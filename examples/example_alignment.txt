@@ -1,0 +1,2 @@
+utterance_id|text|us_ipa|uk_ipa_KArtDial
+ex001|The proposals are to be debated on Monday by city councillors.|ðə pɹəpˈoʊzəlz ɑːɹ təbi dᵻbˈeɪɾᵻd ˌɔn mˈʌndeɪ baɪ sˈɪɾi kˈaʊnsɪlɚz.|ðə pɹəpˈəʊzəlz ɒːə təbɪ dᵻbˈeɪtᵻd ˌɔn mˈʌndeɪ baɪ sˈɪtɪ kˈaʊnsɪləz.
