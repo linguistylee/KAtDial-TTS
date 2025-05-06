@@ -1,0 +1,445 @@
+utterance_id|speaker_id|age|sex|language|text_id|text|us_ipa|uk_ipa_KArtDial
+p225_006|p225|23|F|English|358|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p225_038|p225|23|F|English|157|Diving is no part of football.|dˈIvɪŋ ɪz nˈO pˈɑɹt ʌv fˈʊtbˌɔl.|dˈIvɪŋ ɪz nˈQ pˈɒət ʌv fˈʊtbˌɔl.
+p225_052|p225|23|F|English|210|Already, he has been a tremendous influence in the dressing room.|ˌɔlɹˈɛdi, hi hæz bɪn ɐ tɹəmˈɛndəs ˈɪnflʊəns ɪn ðə dɹˈɛsɪŋ ɹˈum.|ˌɔlɹˈɛdɪ, hɪ haz bɪn ɐ tɹəmˈɛndəs ˈɪnflʊəns ɪn ðə dɹˈɛsɪŋ ɹˈum.
+p225_090|p225|23|F|English|170|I did not have a bet on myself.|ˌI dˈɪd nˌɑt hæv ɐ bˈɛt ˌɔn mIsˈɛlf.|ˌI dˈɪd nˌɒt hav ɐ bˈɛt ˌɔn mIsˈɛlf.
+p225_111|p225|23|F|English|115|It isn't a happy memory.|ˌɪt ˈɪzᵊnt ɐ hˈæpi mˈɛməɹi.|ˌɪt ˈɪzᵊnt ɐ hˈapɪ mˈɛməɹɪ.
+p225_165|p225|23|F|English|215|The Internet is no substitute for customer service.|ði ˈɪntəɹnˌɛt ɪz nˈO sˈʌbstətˌut fɔɹ kˈʌstəməɹ sˈɜɹvəs.|ðɪ ˈɪntəənˌɛt ɪz nˈQ sˈʌbstətˌut fɔə kˈʌstəməə sˈɜəvəs.
+p225_171|p225|23|F|English|260|The report was criticised by the Scottish Consumer Council.|ðə ɹəpˈɔɹt wʌz kɹˈɪTəsˌIzd bI ðə skˈɑTɪʃ kənsˈuməɹ kˈWnsᵊl.|ðə ɹəpˈɔət wʌz kɹˈɪtəsˌIzd bI ðə skˈɒtɪʃ kənsˈuməə kˈWnsᵊl.
+p225_174|p225|23|F|English|181|He was a big influence on our decision to make this show.|hˌi wʌz ɐ bˈɪɡ ˈɪnflʊəns ˌɔn ˌWəɹ dəsˈɪʒᵊn tə mˌAk ðɪs ʃˈO.|hˌi wʌz ɐ bˈɪɡ ˈɪnflʊəns ˌɔn ˌWəə dəsˈɪʒᵊn tə mˌAk ðɪs ʃˈQ.
+p225_212|p225|23|F|English|166|After that nothing could save him.|ˈæftəɹ ðˈæt nˈʌθɪŋ kʊd sˈAv hˌɪm.|ˈɑftəə ðˈat nˈʌθɪŋ kʊd sˈAv hˌɪm.
+p225_240|p225|23|F|English|115|We are in the hat.|wˌi ɑɹ ɪn ðə hˈæt.|wˌi ɒə ɪn ðə hˈat.
+p225_275|p225|23|F|English|226|Similar measures are expected in England and Wales.|sˈɪmᵊləɹ mˈɛʒəɹz ɑɹ ɪkspˈɛktᵻd ɪn ˈɪŋɡlənd ænd wˈAlz.|sˈɪmᵊləə mˈɛʒəəz ɒə ɪkspˈɛktᵻd ɪn ˈɪŋɡlənd ɑnd wˈAlz.
+p225_281|p225|23|F|English|138|They were not at the property yesterday.|ðˌA wɜɹ nˌɑt æt ðə pɹˈɑpəɹTi jˈɛstəɹdˌA.|ðˌA wɜə nˌɒt at ðə pɹˈɒpəətɪ jˈɛstəədˌA.
+p225_290|p225|23|F|English|151|Scotch beef is badly missed.|skˈɑʧ bˈif ɪz bˈædli mˈɪst.|skˈɒʧ bˈif ɪz bˈadlɪ mˈɪst.
+p225_301|p225|23|F|English|135|I must do something about it.|ˌI mˈʌst dˈu sˈʌmθˌɪŋ əbˈWt ɪt.|ˌI mˈʌst dˈu sˈʌmθˌɪŋ əbˈWt ɪt.
+p225_323|p225|23|F|English|109|It is a court case.|ˌɪt ɪz ɐ kˈɔɹt kˈAs.|ˌɪt ɪz ɐ kˈɔət kˈAs.
+p225_346|p225|23|F|English|134|It wasn't a flight of fancy.|ˌɪt wˈʌzᵊnt ɐ flˈIt ʌv fˈænsi.|ˌɪt wˈʌzᵊnt ɐ flˈIt ʌv fˈansɪ.
+p226_006|p226|22|M|English|327|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p226_034|p226|22|M|English|260|Mr Ferguson became a minister after seven years as a journalist.|mˈɪstəɹ fˈɜɹɡəsən bəkˈAm ɐ mˈɪnəstəɹ ˈæftəɹ sˈɛvən jˈɪɹz æz ɐ ʤˈɜɹnəlɪst.|mˈɪstəə fˈɜəɡəsən bəkˈAm ɐ mˈɪnəstəə ˈɑftəə sˈɛvən jˈɪəz az ɐ ʤˈɜənəlɪst.
+p226_052|p226|22|M|English|125|It is the whole package.|ˌɪt ɪz ðə hˈOl pˈækɪʤ.|ˌɪt ɪz ðə hˈQl pˈakɪʤ.
+p226_090|p226|22|M|English|182|New Zealand rugby is totally different.|nˈu zˈilənd ɹˈʌɡbi ɪz tˈOTəli dˈɪfəɹənt.|nˈu zˈilənd ɹˈʌɡbɪ ɪz tˈQtəlɪ dˈɪfəɹənt.
+p226_097|p226|22|M|English|140|We could not get any possession.|wˌi kʊd nˌɑt ɡɛt ˈɛni pəzˈɛʃən.|wˌi kʊd nˌɒt ɡɛt ˈɛnɪ pəzˈɛʃən.
+p226_111|p226|22|M|English|138|It was an adventure.|ˌɪt wʌz ɐn ədvˈɛnʧəɹ.|ˌɪt wʌz ɐn ədvˈɛnʧəə.
+p226_134|p226|22|M|English|225|It's the traumatic event in the childhood of the nation.|ˌɪts ðə tɹɔmˈæTɪk əvˈɛnt ɪn ðə ʧˈIldhˌʊd ʌv ðə nˈAʃən.|ˌɪts ðə tɹɔmˈatɪk əvˈɛnt ɪn ðə ʧˈIldhˌʊd ʌv ðə nˈAʃən.
+p226_163|p226|22|M|English|160|I've learned from my mistakes.|ˌIv lˈɜɹnd fɹʌm mI məstˈAks.|ˌIv lˈɜənd fɹʌm mI məstˈAks.
+p226_165|p226|22|M|English|151|We have to move forward.|wˌi hæv tə mˈuv fˈɔɹwəɹd.|wˌi hav tə mˈuv fˈɔəwəəd.
+p226_171|p226|22|M|English|197|A helpline number is published at the end of this article.|ɐ hˈɛlplˌIn nˈʌmbəɹ ɪz pˈʌblɪʃt æt ði ˈɛnd ʌv ðɪs ˈɑɹTəkᵊl.|ɐ hˈɛlplˌIn nˈʌmbəə ɪz pˈʌblɪʃt at ðɪ ˈɛnd ʌv ðɪs ˈɒətəkᵊl.
+p226_174|p226|22|M|English|150|It's quite a routine.|ˌɪts kwˈIt ɐ ɹutˈin.|ˌɪts kwˈIt ɐ ɹutˈin.
+p226_178|p226|22|M|English|218|Mr Docherty said the whole family was shocked.|mˈɪstəɹ dˈɑʧəɹTi sˈɛd ðə hˈOl fˈæmᵊli wʌz ʃˈɑkt.|mˈɪstəə dˈɒʧəətɪ sˈɛd ðə hˈQl fˈamᵊlɪ wʌz ʃˈɒkt.
+p226_206|p226|22|M|English|243|Some realism was needed about time, resources and management.|sˌʌm ɹˈiəlˌɪzəm wʌz nˈidᵻd əbˈWt tˈIm, ɹˈisˌɔɹsᵻz ænd mˈænɪʤmənt.|sˌʌm ɹˈiəlˌɪzəm wʌz nˈidᵻd əbˈWt tˈIm, ɹˈisˌɔəsᵻz ɑnd mˈɑnɪʤmənt.
+p226_212|p226|22|M|English|196|They like being on the front pages of the newspapers.|ðˌA lˈIk bˈiɪŋ ˌɔn ðə fɹˈʌnt pˈAʤᵻz ʌv ðə nˈuzpˌApəɹz.|ðˌA lˈIk bˈiɪŋ ˌɔn ðə fɹˈʌnt pˈAʤᵻz ʌv ðə nˈuzpˌApəəz.
+p226_214|p226|22|M|English|157|I'm pleased about one thing.|ˌIm plˈizd əbˈWt wˈʌn θˈɪŋ.|ˌIm plˈizd əbˈWt wˈʌn θˈɪŋ.
+p226_234|p226|22|M|English|173|Stewart will travel with some confidence.|stˈuəɹt wɪl tɹˈævᵊl wɪð sˌʌm kˈɑnfədᵊns.|stˈuəət wɪl tɹˈavᵊl wɪð sˌʌm kˈɒnfədᵊns.
+p226_240|p226|22|M|English|162|She is well balanced.|ʃˌi ɪz wˈɛl bˈælənst.|ʃˌi ɪz wˈɛl bˈalənst.
+p226_256|p226|22|M|English|192|Blair is very positive at European Councils.|blˈɛɹ ɪz vˈɛɹi pˈɑzəTɪv æt jˌʊɹəpˈiən kˈWnsᵊlz.|blˈɛə ɪz vˈɛɹɪ pˈɒzətɪv at jˌʊɹəpˈiən kˈWnsᵊlz.
+p226_267|p226|22|M|English|285|George W Bush, the US president, condemned the attacks.|ʤˈɔɹʤ dˈʌbᵊlju bˈʊʃ, ðə jˌuˈɛs pɹˈɛzədˌɛnt, kəndˈɛmd ði ətˈæks.|ʤˈɔəʤ dˈʌbᵊlju bˈʊʃ, ðə jˌuˈɛs pɹˈɛzədˌɛnt, kəndˈɛmd ðɪ ətˈaks.
+p226_269|p226|22|M|English|134|They are never here.|ðˌA ɑɹ nˈɛvəɹ hˈɪɹ.|ðˌA ɒə nˈɛvəə hˈɪə.
+p226_281|p226|22|M|English|134|It happens from time to time.|ˌɪt hˈæpənz fɹʌm tˈIm tə tˈIm.|ˌɪt hˈapənz fɹʌm tˈIm tə tˈIm.
+p226_290|p226|22|M|English|135|Scotland were beaten again.|skˈɑtlənd wɜɹ bˈitn əɡˈɛn.|skˈɒtlənd wɜə bˈitn əɡˈɛn.
+p226_292|p226|22|M|English|121|It goes back a long way.|ˌɪt ɡˈOz bˈæk ɐ lˈɔŋ wˈA.|ˌɪt ɡˈQz bˈak ɐ lˈɔŋ wˈA.
+p226_301|p226|22|M|English|186|However, the snow was welcomed by some.|hWˈɛvəɹ, ðə snˈO wʌz wˈɛlkəmd bI sˌʌm.|hWˈɛvəə, ðə snˈQ wʌz wˈɛlkəmd bI sˌʌm.
+p226_323|p226|22|M|English|110|He said she was mad.|hˌi sˈɛd ʃi wʌz mˈæd.|hˌi sˈɛd ʃɪ wʌz mˈad.
+p226_344|p226|22|M|English|231|He also insisted that no concessions had been made to the French.|hˌi ˈɔlsO ɪnsˈɪstᵻd ðæt nˈO kənsˈɛʃənz hæd bɪn mˌAd tə ðə fɹˈɛnʧ.|hˌi ˈɔlsQ ɪnsˈɪstᵻd ðat nˈQ kənsˈɛʃənz had bɪn mˌAd tə ðə fɹˈɛnʧ.
+p226_346|p226|22|M|English|198|But the disease has not been confined to the Tory Party.|bˌʌt ðə dəzˈiz hæz nˌɑt bɪn kənfˈInd tə ðə tˈɔɹi pˈɑɹTi.|bˌʌt ðə dəzˈiz haz nˌɒt bɪn kənfˈInd tə ðə tˈɔɹɪ pˈɒətɪ.
+p234_006|p234|22|F|Scottish|292|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p234_034|p234|22|F|Scottish|236|It's really no great surprise, because the price difference is so much.|ˌɪts ɹˈiᵊli nˈO ɡɹˈAt səɹpɹˈIz, bəkˈʌz ðə pɹˈIs dˈɪfəɹəns ɪz sˌO mˈʌʧ.|ˌɪts ɹˈiᵊlɪ nˈQ ɡɹˈAt səəpɹˈIz, bəkˈʌz ðə pɹˈIs dˈɪfəɹəns ɪz sˌQ mˈʌʧ.
+p234_038|p234|22|F|Scottish|119|Victory was never in doubt.|vˈɪktəɹi wʌz nˈɛvəɹ ɪn dˈWt.|vˈɪktəɹɪ wʌz nˈɛvəə ɪn dˈWt.
+p234_052|p234|22|F|Scottish|179|I was released after six days.|ˌI wʌz ɹəlˈist ˈæftəɹ sˈɪks dˈAz.|ˌI wʌz ɹəlˈist ˈɑftəə sˈɪks dˈAz.
+p234_090|p234|22|F|Scottish|108|Why do it otherwise?|wˌI dˈu ɪt ˈʌðəɹwˌIz?|wˌI dˈu ɪt ˈʌðəəwˌIz?
+p234_097|p234|22|F|Scottish|183|We have to have a full statement to Parliament.|wˌi hæv tə hæv ɐ fˈʊl stˈAtmənt tə pˈɑɹləmᵊnt.|wˌi hav tə hav ɐ fˈʊl stˈAtmənt tə pˈɒələmᵊnt.
+p234_111|p234|22|F|Scottish|219|That would be decided at the interim results in November, he added.|ðˈæt wʊd bi dəsˈIdᵻd æt ði ˈɪntəɹəm ɹəzˈʌlts ɪn nOvˈɛmbəɹ, hi ˈædᵻd.|ðˈat wʊd bɪ dəsˈIdᵻd at ðɪ ˈɪntəɹəm ɹəzˈʌlts ɪn nQvˈɛmbəə, hɪ ˈadᵻd.
+p234_134|p234|22|F|Scottish|130|It is not so simple.|ˌɪt ɪz nˌɑt sˌO sˈɪmpəl.|ˌɪt ɪz nˌɒt sˌQ sˈɪmpəl.
+p234_163|p234|22|F|Scottish|136|Frankly, it was worth the booking.|fɹˈæŋkli, ɪt wʌz wˈɜɹθ ðə bˈʊkɪŋ.|fɹˈaŋklɪ, ɪt wʌz wˈɜəθ ðə bˈʊkɪŋ.
+p234_165|p234|22|F|Scottish|110|Anyone can do the sums.|ˈɛniwˌʌn kæn dˈu ðə sˈʌmz.|ˈɛniwˌʌn kan dˈu ðə sˈʌmz.
+p234_171|p234|22|F|Scottish|129|Much of the equipment was new.|mˈʌʧ ʌv ði əkwˈɪpmənt wʌz nˈu.|mˈʌʧ ʌv ðɪ əkwˈɪpmənt wʌz nˈu.
+p234_174|p234|22|F|Scottish|149|That was the difference between the sides.|ðˈæt wʌz ðə dˈɪfəɹəns bətwˈin ðə sˈIdz.|ðˈat wʌz ðə dˈɪfəɹəns bətwˈin ðə sˈIdz.
+p234_178|p234|22|F|Scottish|119|I was always in control.|ˌI wʌz ˈɔlwˌAz ɪn kəntɹˈOl.|ˌI wʌz ˈɔlwˌAz ɪn kəntɹˈQl.
+p234_212|p234|22|F|Scottish|187|It wasn't a penalty, it was outside the area.|ˌɪt wˈʌzᵊnt ɐ pˈɛnᵊlti, ɪt wʌz ˌWtsˈId ði ˈɛɹiə.|ˌɪt wˈʌzᵊnt ɐ pˈɛnᵊltɪ, ɪt wʌz ˌWtsˈId ðɪ ˈɛɹiə.
+p234_214|p234|22|F|Scottish|119|This is an interesting link.|ðˌɪs ɪz ɐn ˈɪntɹəstɪŋ lˈɪŋk.|ðˌɪs ɪz ɐn ˈɪntɹəstɪŋ lˈɪŋk.
+p234_234|p234|22|F|Scottish|189|It was served by sheriff officers, not by the council.|ˌɪt wʌz sˈɜɹvd bI ʃˈɛɹəf ˈɔfəsəɹz, nˌɑt bI ðə kˈWnsᵊl.|ˌɪt wʌz sˈɜəvd bI ʃˈɛɹəf ˈɔfəsəəz, nˌɒt bI ðə kˈWnsᵊl.
+p234_240|p234|22|F|Scottish|217|On the outside of an airport, it is very difficult.|ˌɔn ði ˌWtsˈId ʌv ɐn ˈɛɹpˌɔɹt, ɪt ɪz vˈɛɹi dˈɪfəkəlt.|ˌɔn ðɪ ˌWtsˈId ʌv ɐn ˈɛəpˌɔət, ɪt ɪz vˈɛɹɪ dˈɪfəkəlt.
+p234_256|p234|22|F|Scottish|192|This is a sensible and common sense approach.|ðˌɪs ɪz ɐ sˈɛnsəbəl ænd kˈɑmən sˈɛns əpɹˈOʧ.|ðˌɪs ɪz ɐ sˈɛnsəbəl ɑnd kˈɒmən sˈɛns əpɹˈQʧ.
+p234_267|p234|22|F|Scottish|183|We can certainly build on this.|wˌi kæn sˈɜɹtnli bˈɪld ˌɔn ðˈɪs.|wˌi kan sˈɜətnlɪ bˈɪld ˌɔn ðˈɪs.
+p234_269|p234|22|F|Scottish|190|There is a world of difference.|ðˌɛɹ ɪz ɐ wˈɜɹld ʌv dˈɪfəɹəns.|ðˌɛə ɪz ɐ wˈɜəld ʌv dˈɪfəɹəns.
+p234_275|p234|22|F|Scottish|162|The statement contained no surprises.|ðə stˈAtmənt kəntˈAnd nˈO səɹpɹˈIzᵻz.|ðə stˈAtmənt kəntˈAnd nˈQ səəpɹˈIzᵻz.
+p234_281|p234|22|F|Scottish|133|I had to be into it.|ˌI hæd tə bi ˈɪntu ɪt.|ˌI had tə bɪ ˈɪntu ɪt.
+p234_290|p234|22|F|Scottish|161|The party has never fully recovered.|ðə pˈɑɹTi hæz nˈɛvəɹ fˈʊli ɹəkˈʌvəɹd.|ðə pˈɒətɪ haz nˈɛvəə fˈʊlɪ ɹəkˈʌvəəd.
+p234_292|p234|22|F|Scottish|138|His leader wanted to celebrate.|hˌɪz lˈidəɹ wˈɑntᵻd tə sˈɛləbɹˌAt.|hˌɪz lˈidəə wˈɒntᵻd tə sˈɛləbɹˌAt.
+p234_301|p234|22|F|Scottish|136|But that's another story for another day.|bˌʌt ðˈæts ənˈʌðəɹ stˈɔɹi fɔɹ ənˈʌðəɹ dˈA.|bˌʌt ðˈats ənˈʌðəə stˈɔɹɪ fɔə ənˈʌðəə dˈA.
+p234_323|p234|22|F|Scottish|119|And he's the real thing.|ˌænd hiz ðə ɹˈiᵊl θˈɪŋ.|ˌɑnd hiz ðə ɹˈiᵊl θˈɪŋ.
+p234_344|p234|22|F|Scottish|112|We do not have the papers.|wˌi dˈu nˌɑt hæv ðə pˈApəɹz.|wˌi dˈu nˌɒt hav ðə pˈApəəz.
+p234_346|p234|22|F|Scottish|166|For the moment, however, the position is clear.|fˌɔɹ ðə mˈOmᵊnt, hWˈɛvəɹ, ðə pəzˈɪʃən ɪz klˈɪɹ.|fˌɔə ðə mˈQmᵊnt, hWˈɛvəə, ðə pəzˈɪʃən ɪz klˈɪə.
+p238_006|p238|22|F|NorthernIrish|386|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p238_034|p238|22|F|NorthernIrish|232|Overall it has been deeply frustrating and disappointing.|ˌOvəɹˈɔl ɪt hæz bɪn dˈipli fɹˈʌstɹˌATɪŋ ænd dˌɪsəpˈYntɪŋ.|ˌQvəɹˈɔl ɪt haz bɪn dˈiplɪ fɹˈʌstɹˌAtɪŋ ɑnd dˌɪsəpˈYntɪŋ.
+p238_038|p238|22|F|NorthernIrish|255|Alliance Leicester would give it a presence in southern England.|əlˈIəns lˈɛstəɹ wʊd ɡˈɪv ɪt ɐ pɹˈɛzᵊns ɪn sˈʌðəɹn ˈɪŋɡlənd.|əlˈIəns lˈɛstəə wʊd ɡˈɪv ɪt ɐ pɹˈɛzᵊns ɪn sˈʌðəən ˈɪŋɡlənd.
+p238_052|p238|22|F|NorthernIrish|153|He is too weak to move.|hˌi ɪz tˈu wˈik tə mˈuv.|hˌi ɪz tˈu wˈik tə mˈuv.
+p238_090|p238|22|F|NorthernIrish|142|He thought she was amazing.|hˌi θˈɔt ʃi wʌz əmˈAzɪŋ.|hˌi θˈɔt ʃɪ wʌz əmˈAzɪŋ.
+p238_097|p238|22|F|NorthernIrish|187|I was very pleased with them today, though.|ˌI wʌz vˈɛɹi plˈizd wɪð ðˌɛm tədˈA, ðˌO.|ˌI wʌz vˈɛɹɪ plˈizd wɪð ðˌɛm tədˈA, ðˌQ.
+p238_111|p238|22|F|NorthernIrish|236|After five weeks the vehicle will be sold at auction.|ˈæftəɹ fˈIv wˈiks ðə vˈiəkᵊl wɪl bi sˈOld æt ˈɔkʃən.|ˈɑftəə fˈIv wˈiks ðə vˈiəkᵊl wɪl bɪ sˈQld at ˈɔkʃən.
+p238_134|p238|22|F|NorthernIrish|221|The Chancellor will deal from a position of strength.|ðə ʧˈænsᵊləɹ wɪl dˈil fɹʌm ɐ pəzˈɪʃən ʌv stɹˈɛŋθ.|ðə ʧˈansᵊləə wɪl dˈil fɹʌm ɐ pəzˈɪʃən ʌv stɹˈɛŋθ.
+p238_163|p238|22|F|NorthernIrish|236|He plans to call for an aid package from Mr Macdonald.|hˌi plˈænz tə kˈɔl fɔɹ ɐn ˈAd pˈækɪʤ fɹʌm mˈɪstəɹ məkdˈɑnᵊld.|hˌi plˈanz tə kˈɔl fɔə ɐn ˈAd pˈakɪʤ fɹʌm mˈɪstəə məkdˈɒnᵊld.
+p238_165|p238|22|F|NorthernIrish|234|The arrangement will avoid any conflicts of interest.|ði əɹˈAnʤmənt wɪl əvˈYd ˈɛni kˈɑnflˌɪkts ʌv ˈɪntɹəst.|ðɪ əɹˈAnʤmənt wɪl əvˈYd ˈɛnɪ kˈɒnflˌɪkts ʌv ˈɪntɹəst.
+p238_171|p238|22|F|NorthernIrish|161|I've no idea how it works.|ˌIv nˈO Idˈiə hˌW ɪt wˈɜɹks.|ˌIv nˈQ Idˈiə hˌW ɪt wˈɜəks.
+p238_174|p238|22|F|NorthernIrish|226|Emergency services were also on stand-by outside.|əmˈɜɹʤənsi sˈɜɹvəsᵻz wɜɹ ˈɔlsO ˌɔn stˈændbI ˌWtsˈId.|əmˈɜəʤənsɪ sˈɜəvəsᵻz wɜə ˈɔlsQ ˌɔn stˈɑndbI ˌWtsˈId.
+p238_178|p238|22|F|NorthernIrish|247|Strathclyde Police are expected to make an announcement next month.|stɹˈæθklId pəlˈis ɑɹ ɪkspˈɛktᵻd tə mˌAk ɐn ənˈWnsmənt nˈɛkst mˈʌnθ.|stɹˈaθklId pəlˈis ɒə ɪkspˈɛktᵻd tə mˌAk ɐn ənˈWnsmənt nˈɛkst mˈʌnθ.
+p238_206|p238|22|F|NorthernIrish|140|Truth is the child of time.|tɹˈuθ ɪz ðə ʧˈIld ʌv tˈIm.|tɹˈuθ ɪz ðə ʧˈIld ʌv tˈIm.
+p238_212|p238|22|F|NorthernIrish|125|It is time for confession.|ˌɪt ɪz tˈIm fɔɹ kənfˈɛʃən.|ˌɪt ɪz tˈIm fɔə kənfˈɛʃən.
+p238_214|p238|22|F|NorthernIrish|243|Hospital staff described his condition as serious but stable.|hˈɑspˌɪTᵊl stˈæf dəskɹˈIbd hɪz kəndˈɪʃən æz sˈɪɹiəs bˌʌt stˈAbᵊl.|hˈɒspˌɪtᵊl stˈɑf dəskɹˈIbd hɪz kəndˈɪʃən az sˈɪɹiəs bˌʌt stˈAbᵊl.
+p238_234|p238|22|F|NorthernIrish|138|There's always the next century.|ðˌɛɹz ˈɔlwˌAz ðə nˈɛkst sˈɛnʧəɹi.|ðˌɛəz ˈɔlwˌAz ðə nˈɛkst sˈɛnʧəɹɪ.
+p238_240|p238|22|F|NorthernIrish|167|There's only one team in Ayrshire.|ðˌɛɹz ˈOnli wˈʌn tˈim ɪn ˈɛɹʃˌɪɹ.|ðˌɛəz ˈQnlɪ wˈʌn tˈim ɪn ˈɛəʃˌɪə.
+p238_256|p238|22|F|NorthernIrish|172|This wasn't just a big crowd.|ðˌɪs wˈʌzᵊnt ʤˈʌst ɐ bˈɪɡ kɹˈWd.|ðˌɪs wˈʌzᵊnt ʤˈʌst ɐ bˈɪɡ kɹˈWd.
+p238_267|p238|22|F|NorthernIrish|198|The strong performance is expected to continue.|ðə stɹˈɔŋ pəɹfˈɔɹməns ɪz ɪkspˈɛktᵻd tə kəntˈɪnju.|ðə stɹˈɔŋ pəəfˈɔəməns ɪz ɪkspˈɛktᵻd tə kəntˈɪnju.
+p238_269|p238|22|F|NorthernIrish|149|It was a bit of a tightrope.|ˌɪt wʌz ɐ bˈɪt ʌv ɐ tˈItɹˌOp.|ˌɪt wʌz ɐ bˈɪt ʌv ɐ tˈItɹˌQp.
+p238_275|p238|22|F|NorthernIrish|179|Bobby Williamson has been brilliant.|bˈɑbi wˈɪljəmsən hæz bɪn bɹˈɪljənt.|bˈɒbɪ wˈɪljəmsən haz bɪn bɹˈɪljənt.
+p238_281|p238|22|F|NorthernIrish|157|First, the programme was unbalanced.|fˈɜɹst, ðə pɹˈOɡɹˌæm wʌz ˌʌnbˈælənst.|fˈɜəst, ðə pɹˈQɡɹˌam wʌz ˌʌnbˈalənst.
+p238_290|p238|22|F|NorthernIrish|170|We've just had it confirmed.|wˌiv ʤˈʌst hæd ɪt kənfˈɜɹmd.|wˌiv ʤˈʌst had ɪt kənfˈɜəmd.
+p238_292|p238|22|F|NorthernIrish|285|Downing Street insisted, We have made clear that the deadline is absolute.|dˈWnɪŋ stɹˈit ɪnsˈɪstᵻd, wˌi hæv mˌAd klˈɪɹ ðæt ðə dˈɛdlˌIn ɪz ˈæbsəlˌut.|dˈWnɪŋ stɹˈit ɪnsˈɪstᵻd, wˌi hav mˌAd klˈɪə ðat ðə dˈɛdlˌIn ɪz ˈabsəlˌut.
+p238_301|p238|22|F|NorthernIrish|134|how do you get it back?|hˌW dˈu ju ɡɛt ɪt bˈæk?|hˌW dˈu ju ɡɛt ɪt bˈak?
+p238_323|p238|22|F|NorthernIrish|162|The early physical reports were clear.|ði ˈɜɹli fˈɪzəkᵊl ɹəpˈɔɹts wɜɹ klˈɪɹ.|ðɪ ˈɜəlɪ fˈɪzəkᵊl ɹəpˈɔəts wɜə klˈɪə.
+p238_344|p238|22|F|NorthernIrish|211|This is a sensible and common sense approach.|ðˌɪs ɪz ɐ sˈɛnsəbəl ænd kˈɑmən sˈɛns əpɹˈOʧ.|ðˌɪs ɪz ɐ sˈɛnsəbəl ɑnd kˈɒmən sˈɛns əpɹˈQʧ.
+p238_346|p238|22|F|NorthernIrish|149|His third goal was superb.|hˌɪz θˈɜɹd ɡˈOl wʌz supˈɜɹb.|hˌɪz θˈɜəd ɡˈQl wʌz supˈɜəb.
+p241_006|p241|21|M|Scottish|273|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p241_034|p241|21|M|Scottish|103|And we have a singer.|ˌænd wi hæv ɐ sˈɪŋəɹ.|ˌɑnd wɪ hav ɐ sˈɪŋəə.
+p241_038|p241|21|M|Scottish|234|Two other men, including the taxi driver, were wounded in the attack.|tˈu ˈʌðəɹ mˈɛn, ɪnklˈudɪŋ ðə tˈæksi dɹˈIvəɹ, wɜɹ wˈundᵻd ɪn ði ətˈæk.|tˈu ˈʌðəə mˈɛn, ɪnklˈudɪŋ ðə tˈaksɪ dɹˈIvəə, wɜə wˈundᵻd ɪn ðɪ ətˈak.
+p241_052|p241|21|M|Scottish|157|We've got a lot of respect for the Lions.|wˌiv ɡɑt ɐ lˈɑt ʌv ɹəspˈɛkt fɔɹ ðə lˈIənz.|wˌiv ɡɒt ɐ lˈɒt ʌv ɹəspˈɛkt fɔə ðə lˈIənz.
+p241_090|p241|21|M|Scottish|194|The city council is a major property owner in the area.|ðə sˈɪTi kˈWnsᵊl ɪz ɐ mˈAʤəɹ pɹˈɑpəɹTi ˈOnəɹ ɪn ði ˈɛɹiə.|ðə sˈɪtɪ kˈWnsᵊl ɪz ɐ mˈAʤəə pɹˈɒpəətɪ ˈQnəə ɪn ðɪ ˈɛɹiə.
+p241_111|p241|21|M|Scottish|140|It's not a new concept in jazz.|ˌɪts nˌɑt ɐ nˈu kˈɑnsˌɛpt ɪn ʤˈæz.|ˌɪts nˌɒt ɐ nˈu kˈɒnsˌɛpt ɪn ʤˈaz.
+p241_134|p241|21|M|Scottish|187|Nobody will know the feeling of the branches until October.|nˈObˌɑdi wɪl nˈO ðə fˈilɪŋ ʌv ðə bɹˈænʧᵻz ˌʌntˈɪl ɑktˈObəɹ.|nˈQbˌɒdɪ wɪl nˈQ ðə fˈilɪŋ ʌv ðə bɹˈanʧᵻz ˌʌntˈɪl ɒktˈQbəə.
+p241_163|p241|21|M|Scottish|231|Local managers are already involved in talks with potential investors.|lˈOkəl mˈænɪʤəɹz ɑɹ ˌɔlɹˈɛdi ɪnvˈɑlvd ɪn tˈɔks wɪð pətˈɛnʧᵊl ɪnvˈɛstəɹz.|lˈQkəl mˈanɪʤəəz ɒə ˌɔlɹˈɛdɪ ɪnvˈɒlvd ɪn tˈɔks wɪð pətˈɛnʧᵊl ɪnvˈɛstəəz.
+p241_165|p241|21|M|Scottish|117|There was no respite.|ðˌɛɹ wʌz nˈO ɹˈɛspət.|ðˌɛə wʌz nˈQ ɹˈɛspət.
+p241_171|p241|21|M|Scottish|190|A helpline number is published at the end of this article.|ɐ hˈɛlplˌIn nˈʌmbəɹ ɪz pˈʌblɪʃt æt ði ˈɛnd ʌv ðɪs ˈɑɹTəkᵊl.|ɐ hˈɛlplˌIn nˈʌmbəə ɪz pˈʌblɪʃt at ðɪ ˈɛnd ʌv ðɪs ˈɒətəkᵊl.
+p241_174|p241|21|M|Scottish|228|However, the figures were disputed by the Scottish Prison Service.|hWˈɛvəɹ, ðə fˈɪɡjəɹz wɜɹ dɪspjˈuTᵻd bI ðə skˈɑTɪʃ pɹˈɪzᵊn sˈɜɹvəs.|hWˈɛvəə, ðə fˈɪɡjəəz wɜə dɪspjˈutᵻd bI ðə skˈɒtɪʃ pɹˈɪzᵊn sˈɜəvəs.
+p241_178|p241|21|M|Scottish|110|I drove the ball well.|ˌI dɹˈOv ðə bˈɔl wˈɛl.|ˌI dɹˈQv ðə bˈɔl wˈɛl.
+p241_206|p241|21|M|Scottish|171|We see the rapid reaction force as the way ahead.|wˌi sˈi ðə ɹˈæpəd ɹiˈækʃən fˈɔɹs æz ðə wˈA əhˈɛd.|wˌi sˈi ðə ɹˈapəd ɹiˈakʃən fˈɔəs az ðə wˈA əhˈɛd.
+p241_212|p241|21|M|Scottish|161|A Grampian Police spokesman said.|ɐ ɡɹˈæmpiən pəlˈis spˈOksmən sˈɛd.|ɐ ɡɹˈampiən pəlˈis spˈQksmən sˈɛd.
+p241_214|p241|21|M|Scottish|109|It's been a good year.|ˌɪts bɪn ɐ ɡˈʊd jˈɪɹ.|ˌɪts bɪn ɐ ɡˈʊd jˈɪə.
+p241_234|p241|21|M|Scottish|172|We have a free vote on these things in our party.|wˌi hæv ɐ fɹˈi vˈOt ˌɔn ðiz θˈɪŋz ɪn ˌWəɹ pˈɑɹTi.|wˌi hav ɐ fɹˈi vˈQt ˌɔn ðiz θˈɪŋz ɪn ˌWəə pˈɒətɪ.
+p241_240|p241|21|M|Scottish|155|Chambers said he would accept the place.|ʧˈAmbəɹz sˈɛd hi wʊd əksˈɛpt ðə plˈAs.|ʧˈAmbəəz sˈɛd hɪ wʊd əksˈɛpt ðə plˈAs.
+p241_256|p241|21|M|Scottish|103|They are real.|ðˌA ɑɹ ɹˈiᵊl.|ðˌA ɒə ɹˈiᵊl.
+p241_267|p241|21|M|Scottish|189|Similar measures are expected in England and Wales.|sˈɪmᵊləɹ mˈɛʒəɹz ɑɹ ɪkspˈɛktᵻd ɪn ˈɪŋɡlənd ænd wˈAlz.|sˈɪmᵊləə mˈɛʒəəz ɒə ɪkspˈɛktᵻd ɪn ˈɪŋɡlənd ɑnd wˈAlz.
+p241_269|p241|21|M|Scottish|193|Lottery money was intended to be used for good causes.|lˈɑTəɹi mˈʌni wʌz ɪntˈɛndᵻd tə bi jˈuzd fɔɹ ɡˈʊd kˈɔzᵻz.|lˈɒtəɹɪ mˈʌnɪ wʌz ɪntˈɛndᵻd tə bɪ jˈuzd fɔə ɡˈʊd kˈɔzᵻz.
+p241_275|p241|21|M|Scottish|106|It's so awful.|ˌɪts sˌO ˈɔfᵊl.|ˌɪts sˌQ ˈɔfᵊl.
+p241_281|p241|21|M|Scottish|196|But he stressed that the partnership is not a construction company.|bˌʌt hi stɹˈɛst ðæt ðə pˈɑɹtnəɹʃˌɪp ɪz nˌɑt ɐ kənstɹˈʌkʃən kˈʌmpᵊni.|bˌʌt hɪ stɹˈɛst ðat ðə pˈɒətnəəʃˌɪp ɪz nˌɒt ɐ kənstɹˈʌkʃən kˈʌmpᵊnɪ.
+p241_290|p241|21|M|Scottish|150|A new school will be built.|ɐ nˈu skˈul wɪl bi bˈɪlt.|ɐ nˈu skˈul wɪl bɪ bˈɪlt.
+p241_292|p241|21|M|Scottish|207|Mark Fisher was a guest of the Northern Ireland Tourist Board.|mˈɑɹk fˈɪʃəɹ wʌz ɐ ɡˈɛst ʌv ðə nˈɔɹðəɹn ˈIəɹlənd tˈʊɹɪst bˈɔɹd.|mˈɒək fˈɪʃəə wʌz ɐ ɡˈɛst ʌv ðə nˈɔəðəən ˈIəələnd tˈʊɹɪst bˈɔəd.
+p241_301|p241|21|M|Scottish|150|This is a war over our home.|ðˌɪs ɪz ɐ wˈɔɹ ˈOvəɹ ˌWəɹ hˈOm.|ðˌɪs ɪz ɐ wˈɔə ˈQvəə ˌWəə hˈQm.
+p241_323|p241|21|M|Scottish|186|They also recovered a picture of Osama bin Laden.|ðˌA ˈɔlsO ɹəkˈʌvəɹd ɐ pˈɪkʧəɹ ʌv ɑsˈɑmə bˈɪn lˈAdᵊn.|ðˌA ˈɔlsQ ɹəkˈʌvəəd ɐ pˈɪkʧəə ʌv ɒsˈɒmə bˈɪn lˈAdᵊn.
+p241_344|p241|21|M|Scottish|201|I was in a position to challenge for this event and didn't.|ˌI wʌz ɪn ɐ pəzˈɪʃən tə ʧˈælənʤ fɔɹ ðɪs əvˈɛnt ænd dˈɪdᵊnt.|ˌI wʌz ɪn ɐ pəzˈɪʃən tə ʧˈalənʤ fɔə ðɪs əvˈɛnt ɑnd dˈɪdᵊnt.
+p241_346|p241|21|M|Scottish|157|His contract was then not renewed.|hˌɪz kˈɑntɹˌækt wʌz ðˈɛn nˌɑt ɹənˈud.|hˌɪz kˈɒntɹˌakt wʌz ðˈɛn nˌɒt ɹənˈud.
+p245_006|p245|25|M|Irish|337|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p245_034|p245|25|M|Irish|272|They did not replace it with a conviction for culpable homicide.|ðˌA dˈɪd nˌɑt ɹəplˈAs ɪt wɪð ɐ kənvˈɪkʃən fɔɹ kˈʌlpəbᵊl hˈɑməsˌId.|ðˌA dˈɪd nˌɒt ɹəplˈAs ɪt wɪð ɐ kənvˈɪkʃən fɔə kˈʌlpəbᵊl hˈɒməsˌId.
+p245_038|p245|25|M|Irish|98|It has failed.|ˌɪt hæz fˈAld.|ˌɪt haz fˈAld.
+p245_090|p245|25|M|Irish|239|Previously, they were raised in the European Court of Human Rights.|pɹˈiviəsli, ðA wɜɹ ɹˈAzd ɪn ðə jˌʊɹəpˈiən kˈɔɹt ʌv hjˈumən ɹˈIts.|pɹˈiviəslɪ, ðA wɜə ɹˈAzd ɪn ðə jˌʊɹəpˈiən kˈɔət ʌv hjˈumən ɹˈIts.
+p245_097|p245|25|M|Irish|134|It was an adventure.|ˌɪt wʌz ɐn ədvˈɛnʧəɹ.|ˌɪt wʌz ɐn ədvˈɛnʧəə.
+p245_111|p245|25|M|Irish|151|I can't even get into the A team.|ˌI kˈænt ˈivən ɡɛt ˈɪntu ðə ɐ tˈim.|ˌI kˈɑnt ˈivən ɡɛt ˈɪntu ðə ɐ tˈim.
+p245_134|p245|25|M|Irish|220|The petition was formally presented at Downing Street yesterday.|ðə pətˈɪʃən wʌz fˈɔɹməli pɹizˈɛntᵻd æt dˈWnɪŋ stɹˈit jˈɛstəɹdˌA.|ðə pətˈɪʃən wʌz fˈɔəməlɪ pɹizˈɛntᵻd at dˈWnɪŋ stɹˈit jˈɛstəədˌA.
+p245_163|p245|25|M|Irish|130|We did everything by the book.|wˌi dˈɪd ˈɛvəɹiθˌɪŋ bI ðə bˈʊk.|wˌi dˈɪd ˈɛvəɹiθˌɪŋ bI ðə bˈʊk.
+p245_165|p245|25|M|Irish|146|What has caused the demise of singing?|wˌʌt hæz kˈɔzd ðə dəmˈIz ʌv sˈɪŋɪŋ?|wˌʌt haz kˈɔzd ðə dəmˈIz ʌv sˈɪŋɪŋ?
+p245_171|p245|25|M|Irish|124|People will ask about us.|pˈipᵊl wɪl ˈæsk əbˈWt ˌʌs.|pˈipᵊl wɪl ˈɑsk əbˈWt ˌʌs.
+p245_174|p245|25|M|Irish|214|However, he said the money had not been wasted.|hWˈɛvəɹ, hi sˈɛd ðə mˈʌni hæd nˌɑt bɪn wˈAstᵻd.|hWˈɛvəə, hɪ sˈɛd ðə mˈʌnɪ had nˌɒt bɪn wˈAstᵻd.
+p245_178|p245|25|M|Irish|184|It was still there, but right at the end.|ˌɪt wʌz stˈɪl ðˈɛɹ, bˌʌt ɹˈIt æt ði ˈɛnd.|ˌɪt wʌz stˈɪl ðˈɛə, bˌʌt ɹˈIt at ðɪ ˈɛnd.
+p245_206|p245|25|M|Irish|177|But we have not heard a thing from Diego.|bˌʌt wi hæv nˌɑt hˈɜɹd ɐ θˈɪŋ fɹʌm dɪˈAɡO.|bˌʌt wɪ hav nˌɒt hˈɜəd ɐ θˈɪŋ fɹʌm dɪˈAɡQ.
+p245_212|p245|25|M|Irish|298|Jim Wallace, the justice minister, acknowledged that prisoner numbers were a concern.|ʤˈɪm wˈɑlɪs, ðə ʤˈʌstəs mˈɪnəstəɹ, əknˈɑləʤd ðæt pɹˈɪzᵊnəɹ nˈʌmbəɹz wɜɹ ɐ kənsˈɜɹn.|ʤˈɪm wˈɒlɪs, ðə ʤˈʌstəs mˈɪnəstəə, əknˈɒləʤd ðat pɹˈɪzᵊnəə nˈʌmbəəz wɜə ɐ kənsˈɜən.
+p245_214|p245|25|M|Irish|160|At the time, he was a living legend.|ˌæt ðə tˈIm, hi wʌz ɐ lˈɪvɪŋ lˈɛʤənd.|ˌat ðə tˈIm, hɪ wʌz ɐ lˈɪvɪŋ lˈɛʤənd.
+p245_234|p245|25|M|Irish|103|It's only fair.|ˌɪts ˈOnli fˈɛɹ.|ˌɪts ˈQnlɪ fˈɛə.
+p245_240|p245|25|M|Irish|113|I was shocked.|ˌI wʌz ʃˈɑkt.|ˌI wʌz ʃˈɒkt.
+p245_256|p245|25|M|Irish|129|I was happily surprised.|ˌI wʌz hˈæpəli səɹpɹˈIzd.|ˌI wʌz hˈapəlɪ səəpɹˈIzd.
+p245_267|p245|25|M|Irish|157|Our objective is to tackle poverty.|ˌWəɹ əbʤˈɛktɪv ɪz tə tˈækᵊl pˈɑvəɹTi.|ˌWəə əbʤˈɛktɪv ɪz tə tˈakᵊl pˈɒvəətɪ.
+p245_269|p245|25|M|Irish|251|However, he will have his work cut out defending his title.|hWˈɛvəɹ, hi wɪl hæv hɪz wˈɜɹk kˈʌt ˈWt dəfˈɛndɪŋ hɪz tˈITᵊl.|hWˈɛvəə, hɪ wɪl hav hɪz wˈɜək kˈʌt ˈWt dəfˈɛndɪŋ hɪz tˈItᵊl.
+p245_275|p245|25|M|Irish|139|You've got to have both sides.|jˌuv ɡɑt tə hæv bˈOθ sˈIdz.|jˌuv ɡɒt tə hav bˈQθ sˈIdz.
+p245_281|p245|25|M|Irish|156|He was obviously very genuine.|hˌi wʌz ˈɑbviəsli vˈɛɹi ʤˈɛnjəwən.|hˌi wʌz ˈɒbviəslɪ vˈɛɹɪ ʤˈɛnjəwən.
+p245_290|p245|25|M|Irish|141|This is a huge confidence boost.|ðˌɪs ɪz ɐ hjˈuʤ kˈɑnfədᵊns bˈust.|ðˌɪs ɪz ɐ hjˈuʤ kˈɒnfədᵊns bˈust.
+p245_292|p245|25|M|Irish|103|He has retired.|hˌi hæz ɹətˈIəɹd.|hˌi haz ɹətˈIəəd.
+p245_301|p245|25|M|Irish|265|Alex Smith has been a massive influence on my career as well.|ˈælɪks smˈɪθ hæz bɪn ɐ mˈæsɪv ˈɪnflʊəns ˌɔn mI kəɹˈɪɹ æz wˈɛl.|ˈalɪks smˈɪθ haz bɪn ɐ mˈɑsɪv ˈɪnflʊəns ˌɔn mI kəɹˈɪə az wˈɛl.
+p245_323|p245|25|M|Irish|133|I saw some good things.|ˌI sˈɔ sˌʌm ɡˈʊd θˈɪŋz.|ˌI sˈɔ sˌʌm ɡˈʊd θˈɪŋz.
+p245_344|p245|25|M|Irish|183|Chambers said he would accept the place.|ʧˈAmbəɹz sˈɛd hi wʊd əksˈɛpt ðə plˈAs.|ʧˈAmbəəz sˈɛd hɪ wʊd əksˈɛpt ðə plˈAs.
+p245_346|p245|25|M|Irish|239|A formal announcement is expected this morning at a news conference.|ɐ fˈɔɹmᵊl ənˈWnsmənt ɪz ɪkspˈɛktᵻd ðɪs mˈɔɹnɪŋ æt ɐ nˈuz kˈɑnfəɹəns.|ɐ fˈɔəmᵊl ənˈWnsmənt ɪz ɪkspˈɛktᵻd ðɪs mˈɔənɪŋ at ɐ nˈuz kˈɒnfəɹəns.
+p248_006|p248|23|F|Indian|364|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p248_034|p248|23|F|Indian|272|Suggestions of the action being a punishment were dismissed.|səʤˈɛsʧənz ʌv ði ˈækʃən bˈiɪŋ ɐ pˈʌnɪʃmᵊnt wɜɹ dəsmˈɪst.|səʤˈɛsʧənz ʌv ðɪ ˈakʃən bˈiɪŋ ɐ pˈʌnɪʃmᵊnt wɜə dəsmˈɪst.
+p248_038|p248|23|F|Indian|201|But it may take some time to confirm the findings.|bˌʌt ɪt mˈA tˈAk sˌʌm tˈIm tə kənfˈɜɹm ðə fˈIndɪŋz.|bˌʌt ɪt mˈA tˈAk sˌʌm tˈIm tə kənfˈɜəm ðə fˈIndɪŋz.
+p248_052|p248|23|F|Indian|202|In essence, the teaching profession has a choice.|ɪn ˈɛsᵊns, ðə tˈiʧɪŋ pɹəfˈɛʃən hæz ɐ ʧˈYs.|ɪn ˈɛsᵊns, ðə tˈiʧɪŋ pɹəfˈɛʃən haz ɐ ʧˈYs.
+p248_090|p248|23|F|Indian|192|Yesterday, he continued to keep a low profile.|jˈɛstəɹdˌA, hi kəntˈɪnjud tə kˈip ɐ lˈO pɹˈOfˌIl.|jˈɛstəədˌA, hɪ kəntˈɪnjud tə kˈip ɐ lˈQ pɹˈQfˌIl.
+p248_097|p248|23|F|Indian|129|I had a ball today.|ˌI hæd ɐ bˈɔl tədˈA.|ˌI had ɐ bˈɔl tədˈA.
+p248_111|p248|23|F|Indian|157|We do not expect any surplus.|wˌi dˈu nˌɑt ɪkspˈɛkt ˈɛni sˈɜɹpləs.|wˌi dˈu nˌɒt ɪkspˈɛkt ˈɛnɪ sˈɜəpləs.
+p248_134|p248|23|F|Indian|130|Our intentions are real.|ˌWəɹ ɪntˈɛnʧənz ɑɹ ɹˈiᵊl.|ˌWəə ɪntˈɛnʧənz ɒə ɹˈiᵊl.
+p248_163|p248|23|F|Indian|196|It could take years for the tunnel to be reopened.|ˌɪt kʊd tˈAk jˈɪɹz fɔɹ ðə tˈʌnᵊl tə bi ɹiˈOpᵊnd.|ˌɪt kʊd tˈAk jˈɪəz fɔə ðə tˈʌnᵊl tə bɪ ɹiˈQpᵊnd.
+p248_165|p248|23|F|Indian|172|We knew we had the goal we wanted.|wˌi nˈu wi hæd ðə ɡˈOl wi wˈɑntᵻd.|wˌi nˈu wɪ had ðə ɡˈQl wɪ wˈɒntᵻd.
+p248_171|p248|23|F|Indian|187|Waiting times for these services are too long.|wˈATɪŋ tˈImz fɔɹ ðiz sˈɜɹvəsᵻz ɑɹ tˈu lˈɔŋ.|wˈAtɪŋ tˈImz fɔə ðiz sˈɜəvəsᵻz ɒə tˈu lˈɔŋ.
+p248_174|p248|23|F|Indian|114|The jury is still out.|ðə ʤˈʊɹi ɪz stˈɪl ˈWt.|ðə ʤˈʊɹɪ ɪz stˈɪl ˈWt.
+p248_178|p248|23|F|Indian|211|There is no evidence of a Little Scotland emerging.|ðˌɛɹ ɪz nˈO ˈɛvədᵊns ʌv ɐ lˈɪTᵊl skˈɑtlənd əmˈɜɹʤɪŋ.|ðˌɛə ɪz nˈQ ˈɛvədᵊns ʌv ɐ lˈɪtᵊl skˈɒtlənd əmˈɜəʤɪŋ.
+p248_206|p248|23|F|Indian|163|We have an election in eight days.|wˌi hæv ɐn əlˈɛkʃən ɪn ˈAt dˈAz.|wˌi hav ɐn əlˈɛkʃən ɪn ˈAt dˈAz.
+p248_212|p248|23|F|Indian|224|The proposals are to be debated on Monday by city councillors.|ðə pɹəpˈOzᵊlz ɑɹ tə bi dᵻbˈATᵻd ˌɔn mˈʌndˌA bI sˈɪTi kˈWnsᵊləɹz.|ðə pɹəpˈQzᵊlz ɒə tə bɪ dᵻbˈAtᵻd ˌɔn mˈʌndˌA bI sˈɪtɪ kˈWnsᵊləəz.
+p248_214|p248|23|F|Indian|140|It had all been arranged.|ˌɪt hæd ˈɔl bɪn əɹˈAnʤd.|ˌɪt had ˈɔl bɪn əɹˈAnʤd.
+p248_234|p248|23|F|Indian|119|They should come forward.|ðˌA ʃˌʊd kˈʌm fˈɔɹwəɹd.|ðˌA ʃˌʊd kˈʌm fˈɔəwəəd.
+p248_240|p248|23|F|Indian|136|My future is in the marathon.|mˌI fjˈuʧəɹ ɪz ɪn ðə mˈɛɹəθˌɑn.|mˌI fjˈuʧəə ɪz ɪn ðə mˈɛɹəθˌɒn.
+p248_256|p248|23|F|Indian|110|they fail to engage.|ðA fˈAl tʊ ɪnɡˈAʤ.|ðA fˈAl tʊ ɪnɡˈAʤ.
+p248_267|p248|23|F|Indian|230|Perhaps it's because I haven't finished the first two races.|pəɹhˈæps ɪts bəkˈʌz ˌI hˈævᵊnt fˈɪnəʃt ðə fˈɜɹst tˈu ɹˈAsᵻz.|pəəhˈaps ɪts bəkˈʌz ˌI hˈɑvᵊnt fˈɪnəʃt ðə fˈɜəst tˈu ɹˈAsᵻz.
+p248_269|p248|23|F|Indian|137|Immediate action must be taken.|ɪmˈidiət ˈækʃən mˈʌst bi tˈAkən.|ɪmˈidiət ˈakʃən mˈʌst bɪ tˈAkən.
+p248_275|p248|23|F|Indian|253|Yesterday, he had a chilling warning for the game in Scotland.|jˈɛstəɹdˌA, hi hæd ɐ ʧˈɪlɪŋ wˈɔɹnɪŋ fɔɹ ðə ɡˈAm ɪn skˈɑtlənd.|jˈɛstəədˌA, hɪ had ɐ ʧˈɪlɪŋ wˈɔənɪŋ fɔə ðə ɡˈAm ɪn skˈɒtlənd.
+p248_281|p248|23|F|Indian|167|He will address the nation this evening.|hˌi wɪl ədɹˈɛs ðə nˈAʃən ðɪs ˈivnɪŋ.|hˌi wɪl ədɹˈɛs ðə nˈAʃən ðɪs ˈivnɪŋ.
+p248_290|p248|23|F|Indian|132|IT S all in the hair.|ˈɪt ˈɛs ˈɔl ɪn ðə hˈɛɹ.|ˈɪt ˈɛs ˈɔl ɪn ðə hˈɛə.
+p248_292|p248|23|F|Indian|157|I thought it was my only chance.|ˌI θˈɔt ɪt wʌz mI ˈOnli ʧˈæns.|ˌI θˈɔt ɪt wʌz mI ˈQnlɪ ʧˈans.
+p248_301|p248|23|F|Indian|221|However, he is a coach, and he remains a coach at heart.|hWˈɛvəɹ, hi ɪz ɐ kˈOʧ, ænd hi ɹəmˈAnz ɐ kˈOʧ æt hˈɑɹt.|hWˈɛvəə, hɪ ɪz ɐ kˈQʧ, ɑnd hɪ ɹəmˈAnz ɐ kˈQʧ at hˈɒət.
+p248_323|p248|23|F|Indian|83|Who will do it?|hˌu wɪl dˈu ɪt?|hˌu wɪl dˈu ɪt?
+p248_344|p248|23|F|Indian|196|They say that vital evidence was not heard in court.|ðˌA sˈA ðæt vˈITᵊl ˈɛvədᵊns wʌz nˌɑt hˈɜɹd ɪn kˈɔɹt.|ðˌA sˈA ðat vˈItᵊl ˈɛvədᵊns wʌz nˌɒt hˈɜəd ɪn kˈɔət.
+p248_346|p248|23|F|Indian|115|Tyson is overwhelmed.|tˈIsən ɪz ˌOvəɹhwˈɛlmd.|tˈIsən ɪz ˌQvəəhwˈɛlmd.
+p269_006|p269|20|F|English|257|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p269_034|p269|20|F|English|219|Mr Ferguson became a minister after seven years as a journalist.|mˈɪstəɹ fˈɜɹɡəsən bəkˈAm ɐ mˈɪnəstəɹ ˈæftəɹ sˈɛvən jˈɪɹz æz ɐ ʤˈɜɹnəlɪst.|mˈɪstəə fˈɜəɡəsən bəkˈAm ɐ mˈɪnəstəə ˈɑftəə sˈɛvən jˈɪəz az ɐ ʤˈɜənəlɪst.
+p269_038|p269|20|F|English|199|Other members of the family were too upset to comment last night.|ˈʌðəɹ mˈɛmbəɹz ʌv ðə fˈæmᵊli wɜɹ tˈu ˌʌpsˈɛt tə kˈɑmˌɛnt lˈæst nˈIt.|ˈʌðəə mˈɛmbəəz ʌv ðə fˈamᵊlɪ wɜə tˈu ˌʌpsˈɛt tə kˈɒmˌɛnt lˈɑst nˈIt.
+p269_052|p269|20|F|English|94|It's very odd.|ˌɪts vˈɛɹi ˈɑd.|ˌɪts vˈɛɹɪ ˈɒd.
+p269_090|p269|20|F|English|159|He put some colour into Scottish history.|hˌi pˌʊt sˌʌm kˈʌləɹ ˈɪntu skˈɑTɪʃ hˈɪstəɹi.|hˌi pˌʊt sˌʌm kˈʌləə ˈɪntu skˈɒtɪʃ hˈɪstəɹɪ.
+p269_097|p269|20|F|English|245|Previously, they were raised in the European Court of Human Rights.|pɹˈiviəsli, ðA wɜɹ ɹˈAzd ɪn ðə jˌʊɹəpˈiən kˈɔɹt ʌv hjˈumən ɹˈIts.|pɹˈiviəslɪ, ðA wɜə ɹˈAzd ɪn ðə jˌʊɹəpˈiən kˈɔət ʌv hjˈumən ɹˈIts.
+p269_111|p269|20|F|English|162|The picture is the same across Scotland.|ðə pˈɪkʧəɹ ɪz ðə sˈAm əkɹˈɔs skˈɑtlənd.|ðə pˈɪkʧəə ɪz ðə sˈAm əkɹˈɔs skˈɒtlənd.
+p269_134|p269|20|F|English|137|We had a reunion last week.|wˌi hæd ɐ ɹijˈunjən lˈæst wˈik.|wˌi had ɐ ɹijˈunjən lˈɑst wˈik.
+p269_163|p269|20|F|English|151|This latter point is hugely important.|ðˌɪs lˈæTəɹ pˈYnt ɪz hjˈuʤli ɪmpˈɔɹtᵊnt.|ðˌɪs lˈatəə pˈYnt ɪz hjˈuʤlɪ ɪmpˈɔətᵊnt.
+p269_165|p269|20|F|English|130|It is an attitude of mind.|ˌɪt ɪz ɐn ˈæTətˌud ʌv mˈInd.|ˌɪt ɪz ɐn ˈatətˌud ʌv mˈInd.
+p269_171|p269|20|F|English|144|We knew we had the goal we wanted.|wˌi nˈu wi hæd ðə ɡˈOl wi wˈɑntᵻd.|wˌi nˈu wɪ had ðə ɡˈQl wɪ wˈɒntᵻd.
+p269_174|p269|20|F|English|193|Mark Fisher was a guest of the Northern Ireland Tourist Board.|mˈɑɹk fˈɪʃəɹ wʌz ɐ ɡˈɛst ʌv ðə nˈɔɹðəɹn ˈIəɹlənd tˈʊɹɪst bˈɔɹd.|mˈɒək fˈɪʃəə wʌz ɐ ɡˈɛst ʌv ðə nˈɔəðəən ˈIəələnd tˈʊɹɪst bˈɔəd.
+p269_206|p269|20|F|English|209|Some realism was needed about time, resources and management.|sˌʌm ɹˈiəlˌɪzəm wʌz nˈidᵻd əbˈWt tˈIm, ɹˈisˌɔɹsᵻz ænd mˈænɪʤmənt.|sˌʌm ɹˈiəlˌɪzəm wʌz nˈidᵻd əbˈWt tˈIm, ɹˈisˌɔəsᵻz ɑnd mˈɑnɪʤmənt.
+p269_212|p269|20|F|English|88|Feel the heat?|fˈil ðə hˈit?|fˈil ðə hˈit?
+p269_214|p269|20|F|English|233|We have the experience, the courses, and an abundance of confidence.|wˌi hæv ði ɪkspˈɪɹiəns, ðə kˈɔɹsᵻz, ænd ɐn əbˈʌndᵊns ʌv kˈɑnfədᵊns.|wˌi hav ðɪ ɪkspˈɪɹiəns, ðə kˈɔəsᵻz, ɑnd ɐn əbˈʌndᵊns ʌv kˈɒnfədᵊns.
+p269_234|p269|20|F|English|110|It's like a basketball.|ˌɪts lˈIk ɐ bˈæskətbˌɔl.|ˌɪts lˈIk ɐ bˈɑskətbˌɔl.
+p269_240|p269|20|F|English|83|It's quite nice.|ˌɪts kwˈIt nˈIs.|ˌɪts kwˈIt nˈIs.
+p269_256|p269|20|F|English|102|It is nearly there.|ˌɪt ɪz nˈɪɹli ðˈɛɹ.|ˌɪt ɪz nˈɪəlɪ ðˈɛə.
+p269_267|p269|20|F|English|116|The warning is timely.|ðə wˈɔɹnɪŋ ɪz tˈImli.|ðə wˈɔənɪŋ ɪz tˈImlɪ.
+p269_269|p269|20|F|English|140|They want to shut the Scottish Office.|ðˌA wˈɑnt tə ʃˈʌt ðə skˈɑTɪʃ ˈɔfəs.|ðˌA wˈɒnt tə ʃˈʌt ðə skˈɒtɪʃ ˈɔfəs.
+p269_275|p269|20|F|English|211|We do not want any terrorist attacks on any Israeli civilians.|wˌi dˈu nˌɑt wˈɑnt ˈɛni tˈɛɹəɹɪst ətˈæks ˌɔn ˈɛni ɪzɹˈAli səvˈɪljənz.|wˌi dˈu nˌɒt wˈɒnt ˈɛnɪ tˈɛəəɹɪst ətˈaks ˌɔn ˈɛnɪ ɪzɹˈAlɪ səvˈɪljənz.
+p269_281|p269|20|F|English|186|He promised to lead from the front in the battle for entry.|hˌi pɹˈɑməst tə lˈid fɹʌm ðə fɹˈʌnt ɪn ðə bˈæTᵊl fɔɹ ˈɛntɹi.|hˌi pɹˈɒməst tə lˈid fɹʌm ðə fɹˈʌnt ɪn ðə bˈatᵊl fɔə ˈɛntɹɪ.
+p269_290|p269|20|F|English|133|You've got to have both sides.|jˌuv ɡɑt tə hæv bˈOθ sˈIdz.|jˌuv ɡɒt tə hav bˈQθ sˈIdz.
+p269_292|p269|20|F|English|106|It was a virus.|ˌɪt wʌz ɐ vˈIɹəs.|ˌɪt wʌz ɐ vˈIɹəs.
+p269_301|p269|20|F|English|151|It's an issue that will have to be tackled.|ˌɪts ɐn ˈɪʃu ðæt wɪl hæv tə bi tˈækᵊld.|ˌɪts ɐn ˈɪʃu ðat wɪl hav tə bɪ tˈakᵊld.
+p269_323|p269|20|F|English|229|The Government in Westminster is simply not prepared to save him.|ðə ɡˈʌvəɹnmənt ɪn wˈɛstmˌɪnstəɹ ɪz sˈɪmpli nˌɑt pɹipˈɛɹd tə sˈAv hˌɪm.|ðə ɡˈʌvəənmənt ɪn wˈɛstmˌɪnstəə ɪz sˈɪmplɪ nˌɒt pɹipˈɛəd tə sˈAv hˌɪm.
+p269_344|p269|20|F|English|129|The boat was fantastic.|ðə bˈOt wʌz fæntˈæstɪk.|ðə bˈQt wʌz fɑntˈɑstɪk.
+p269_346|p269|20|F|English|182|Later in the day he was forced to explain his position.|lˈATəɹ ɪn ðə dˈA hi wʌz fˈɔɹst tʊ ɪksplˈAn hɪz pəzˈɪʃən.|lˈAtəə ɪn ðə dˈA hɪ wʌz fˈɔəst tʊ ɪksplˈAn hɪz pəzˈɪʃən.
+p270_006|p270|21|M|English|323|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p270_034|p270|21|M|English|243|Of course, on Tuesday, United were beaten despite this.|ˌʌv kˈɔɹs, ˌɔn tˈuzdˌA, junˈITᵻd wɜɹ bˈitn dəspˈIt ðˈɪs.|ˌʌv kˈɔəs, ˌɔn tˈuzdˌA, junˈItᵻd wɜə bˈitn dəspˈIt ðˈɪs.
+p270_038|p270|21|M|English|184|The staff are as good as any staff in the city.|ðə stˈæf ɑɹ æz ɡˈʊd æz ˈɛni stˈæf ɪn ðə sˈɪTi.|ðə stˈɑf ɒə az ɡˈʊd az ˈɛnɪ stˈɑf ɪn ðə sˈɪtɪ.
+p270_052|p270|21|M|English|108|Is it worth it?|ˌɪz ɪt wˈɜɹθ ɪt?|ˌɪz ɪt wˈɜəθ ɪt?
+p270_090|p270|21|M|English|217|He is an extraordinary writer on so many levels.|hˌi ɪz ɐn ɪkstɹˈɔɹdᵊnˌɛɹi ɹˈITəɹ ˌɔn sˌO mˈɛni lˈɛvᵊlz.|hˌi ɪz ɐn ɪkstɹˈɔədᵊnˌɛɹɪ ɹˈItəə ˌɔn sˌQ mˈɛnɪ lˈɛvᵊlz.
+p270_097|p270|21|M|English|155|But the battle has only just begun.|bˌʌt ðə bˈæTᵊl hæz ˈOnli ʤˈʌst bəɡˈʌn.|bˌʌt ðə bˈatᵊl haz ˈQnlɪ ʤˈʌst bəɡˈʌn.
+p270_111|p270|21|M|English|157|The website has changed the company.|ðə wˈɛbsˌIt hæz ʧˈAnʤd ðə kˈʌmpᵊni.|ðə wˈɛbsˌIt haz ʧˈAnʤd ðə kˈʌmpᵊnɪ.
+p270_134|p270|21|M|English|110|So what happens next?|sˌO wˌʌt hˈæpənz nˈɛkst?|sˌQ wˌʌt hˈapənz nˈɛkst?
+p270_163|p270|21|M|English|202|There remains an outstanding damages action against the former.|ðˌɛɹ ɹəmˈAnz ɐn ˌWtstˈændɪŋ dˈæmɪʤᵻz ˈækʃən əɡˈɛnst ðə fˈɔɹməɹ.|ðˌɛə ɹəmˈAnz ɐn ˌWtstˈɑndɪŋ dˈamɪʤᵻz ˈakʃən əɡˈɛnst ðə fˈɔəməə.
+p270_165|p270|21|M|English|151|This action reflects a slump in bookings.|ðˌɪs ˈækʃən ɹəflˈɛkts ɐ slˈʌmp ɪn bˈʊkɪŋz.|ðˌɪs ˈakʃən ɹəflˈɛkts ɐ slˈʌmp ɪn bˈʊkɪŋz.
+p270_171|p270|21|M|English|134|That would open the gates of hell.|ðˈæt wʊd ˈOpᵊn ðə ɡˈAts ʌv hˈɛl.|ðˈat wʊd ˈQpᵊn ðə ɡˈAts ʌv hˈɛl.
+p270_174|p270|21|M|English|130|There is no signature on this document.|ðˌɛɹ ɪz nˈO sˈɪɡnəʧəɹ ˌɔn ðɪs dˈɑkjəmənt.|ðˌɛə ɪz nˈQ sˈɪɡnəʧəə ˌɔn ðɪs dˈɒkjəmənt.
+p270_178|p270|21|M|English|106|The jury is still out.|ðə ʤˈʊɹi ɪz stˈɪl ˈWt.|ðə ʤˈʊɹɪ ɪz stˈɪl ˈWt.
+p270_206|p270|21|M|English|147|The early physical reports were clear.|ði ˈɜɹli fˈɪzəkᵊl ɹəpˈɔɹts wɜɹ klˈɪɹ.|ðɪ ˈɜəlɪ fˈɪzəkᵊl ɹəpˈɔəts wɜə klˈɪə.
+p270_212|p270|21|M|English|239|British Midland has applied for permission to fly to the US.|bɹˈɪTɪʃ mˈɪdlənd hæz əplˈId fɔɹ pəɹmˈɪʃən tə flˈI tə ðə jˌuˈɛs.|bɹˈɪtɪʃ mˈɪdlənd haz əplˈId fɔə pəəmˈɪʃən tə flˈI tə ðə jˌuˈɛs.
+p270_214|p270|21|M|English|153|There can be no compromise on that demand.|ðˌɛɹ kæn bi nˈO kˈɑmpɹəmˌIz ˌɔn ðˈæt dəmˈænd.|ðˌɛə kan bɪ nˈQ kˈɒmpɹəmˌIz ˌɔn ðˈat dəmˈɑnd.
+p270_234|p270|21|M|English|140|People should make their own decisions.|pˈipᵊl ʃˌʊd mˌAk ðɛɹ ˈOn dəsˈɪʒᵊnz.|pˈipᵊl ʃˌʊd mˌAk ðɛə ˈQn dəsˈɪʒᵊnz.
+p270_240|p270|21|M|English|136|We were a shambles at the back.|wˌi wɜɹ ɐ ʃˈæmbəlz æt ðə bˈæk.|wˌi wɜə ɐ ʃˈambəlz at ðə bˈak.
+p270_256|p270|21|M|English|140|Labour was too busy to respond.|lˈAbəɹ wʌz tˈu bˈɪzi tə ɹəspˈɑnd.|lˈAbəə wʌz tˈu bˈɪzɪ tə ɹəspˈɒnd.
+p270_267|p270|21|M|English|108|It is probably in the culture.|ˌɪt ɪz pɹˈɑbəbli ɪn ðə kˈʌlʧəɹ.|ˌɪt ɪz pɹˈɒbəblɪ ɪn ðə kˈʌlʧəə.
+p270_269|p270|21|M|English|104|I'd never run for them.|ˌId nˈɛvəɹ ɹˈʌn fɔɹ ðˌɛm.|ˌId nˈɛvəə ɹˈʌn fɔə ðˌɛm.
+p270_275|p270|21|M|English|123|And they were being paid?|ˌænd ðA wɜɹ bˈiɪŋ pˈAd?|ˌɑnd ðA wɜə bˈiɪŋ pˈAd?
+p270_281|p270|21|M|English|147|This could put pressure on UK inflation.|ðˌɪs kʊd pˌʊt pɹˈɛʃəɹ ˌɔn jˌukˈA ɪnflˈAʃən.|ðˌɪs kʊd pˌʊt pɹˈɛʃəə ˌɔn jˌukˈA ɪnflˈAʃən.
+p270_290|p270|21|M|English|119|It involved the same people.|ˌɪt ɪnvˈɑlvd ðə sˈAm pˈipᵊl.|ˌɪt ɪnvˈɒlvd ðə sˈAm pˈipᵊl.
+p270_292|p270|21|M|English|155|You have to expect this type of thing.|jˌu hæv tʊ ɪkspˈɛkt ðɪs tˈIp ʌv θˈɪŋ.|jˌu hav tʊ ɪkspˈɛkt ðɪs tˈIp ʌv θˈɪŋ.
+p270_301|p270|21|M|English|140|The rescue package is public money.|ðə ɹˈɛskju pˈækɪʤ ɪz pˈʌblɪk mˈʌni.|ðə ɹˈɛskju pˈakɪʤ ɪz pˈʌblɪk mˈʌnɪ.
+p270_323|p270|21|M|English|108|What do we want to do that for?|wˌʌt dˈu wi wˈɑnt tə dˈu ðˈæt fɔɹ?|wˌʌt dˈu wɪ wˈɒnt tə dˈu ðˈat fɔə?
+p270_344|p270|21|M|English|106|So, did she meet him?|sˌO, dˈɪd ʃi mˈit hˌɪm?|sˌQ, dˈɪd ʃɪ mˈit hˌɪm?
+p270_346|p270|21|M|English|91|And does it?|ˌænd dˈʌz ɪt?|ˌɑnd dˈʌz ɪt?
+p294_006|p294|33|F|American|362|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p294_034|p294|33|F|American|151|Other people had looked at it.|ˈʌðəɹ pˈipᵊl hæd lˈʊkt æt ɪt.|ˈʌðəə pˈipᵊl had lˈʊkt at ɪt.
+p294_038|p294|33|F|American|166|Their ambition is to go back.|ðˌɛɹ æmbˈɪʃən ɪz tə ɡˌO bˈæk.|ðˌɛə ambˈɪʃən ɪz tə ɡˌQ bˈak.
+p294_052|p294|33|F|American|154|The course record was in his name.|ðə kˈɔɹs ɹˈɛkəɹd wʌz ɪn hɪz nˈAm.|ðə kˈɔəs ɹˈɛkəəd wʌz ɪn hɪz nˈAm.
+p294_090|p294|33|F|American|159|He had just returned from a run.|hˌi hæd ʤˈʌst ɹətˈɜɹnd fɹʌm ɐ ɹˈʌn.|hˌi had ʤˈʌst ɹətˈɜənd fɹʌm ɐ ɹˈʌn.
+p294_097|p294|33|F|American|157|In fact, they go hand in hand.|ɪn fˈækt, ðA ɡˌO hˈænd ɪn hˈænd.|ɪn fˈakt, ðA ɡˌQ hˈɑnd ɪn hˈɑnd.
+p294_111|p294|33|F|American|173|We have great confidence in Derek.|wˌi hæv ɡɹˈAt kˈɑnfədᵊns ɪn dˈɛɹɪk.|wˌi hav ɡɹˈAt kˈɒnfədᵊns ɪn dˈɛɹɪk.
+p294_134|p294|33|F|American|171|I have had a wonderful career.|ˌI hæv hæd ɐ wˈʌndəɹfᵊl kəɹˈɪɹ.|ˌI hav had ɐ wˈʌndəəfᵊl kəɹˈɪə.
+p294_163|p294|33|F|American|157|He deserves a second chance.|hˌi dəzˈɜɹvz ɐ sˈɛkənd ʧˈæns.|hˌi dəzˈɜəvz ɐ sˈɛkənd ʧˈans.
+p294_165|p294|33|F|American|156|There was no change in the strategy.|ðˌɛɹ wʌz nˈO ʧˈAnʤ ɪn ðə stɹˈæTəʤi.|ðˌɛə wʌz nˈQ ʧˈAnʤ ɪn ðə stɹˈatəʤɪ.
+p294_171|p294|33|F|American|170|We have a genuine budget in place.|wˌi hæv ɐ ʤˈɛnjəwən bˈʌʤət ɪn plˈAs.|wˌi hav ɐ ʤˈɛnjəwən bˈʌʤət ɪn plˈAs.
+p294_174|p294|33|F|American|146|These things can happen.|ðˌiz θˈɪŋz kæn hˈæpən.|ðˌiz θˈɪŋz kan hˈapən.
+p294_178|p294|33|F|American|130|Harry will be up for it.|hˈɛɹi wɪl bi ˌʌp fɔɹ ɪt.|hˈɛɹɪ wɪl bɪ ˌʌp fɔə ɪt.
+p294_206|p294|33|F|American|164|The first eviction takes place on Sunday.|ðə fˈɜɹst əvˈɪkʃən tˈAks plˈAs ˌɔn sˈʌndˌA.|ðə fˈɜəst əvˈɪkʃən tˈAks plˈAs ˌɔn sˈʌndˌA.
+p294_212|p294|33|F|American|130|I have no secrets.|ˌI hæv nˈO sˈikɹəts.|ˌI hav nˈQ sˈikɹəts.
+p294_214|p294|33|F|American|195|He doesn't need to be told, he knows the truth.|hˌi dˈʌzᵊnt nˈid tə bi tˈOld, hi nˈOz ðə tɹˈuθ.|hˌi dˈʌzᵊnt nˈid tə bɪ tˈQld, hɪ nˈQz ðə tɹˈuθ.
+p294_234|p294|33|F|American|161|Who does he think will win?|hˌu dˈʌz hi θˈɪŋk wɪl wˈɪn?|hˌu dˈʌz hɪ θˈɪŋk wɪl wˈɪn?
+p294_240|p294|33|F|American|134|We got the guarantee.|wˌi ɡɑt ðə ɡˌɛɹəntˈi.|wˌi ɡɒt ðə ɡˌɛɹəntˈi.
+p294_256|p294|33|F|American|173|This would give Scotland around eight members.|ðˌɪs wʊd ɡˈɪv skˈɑtlənd əɹˈWnd ˈAt mˈɛmbəɹz.|ðˌɪs wʊd ɡˈɪv skˈɒtlənd əɹˈWnd ˈAt mˈɛmbəəz.
+p294_267|p294|33|F|American|138|I would love to travel with it.|ˌI wʊd lˈʌv tə tɹˈævᵊl wɪð ɪt.|ˌI wʊd lˈʌv tə tɹˈavᵊl wɪð ɪt.
+p294_269|p294|33|F|American|168|It is a common condition in children.|ˌɪt ɪz ɐ kˈɑmən kəndˈɪʃən ɪn ʧˈɪldɹᵊn.|ˌɪt ɪz ɐ kˈɒmən kəndˈɪʃən ɪn ʧˈɪldɹᵊn.
+p294_275|p294|33|F|American|155|We've been here before.|wˌiv bɪn hˈɪɹ bəfˈɔɹ.|wˌiv bɪn hˈɪə bəfˈɔə.
+p294_281|p294|33|F|American|154|I've never seen them down here.|ˌIv nˈɛvəɹ sˈin ðˌɛm dˌWn hˈɪɹ.|ˌIv nˈɛvəə sˈin ðˌɛm dˌWn hˈɪə.
+p294_290|p294|33|F|American|163|It's a blunt instrument anyway.|ˌɪts ɐ blˈʌnt ˈɪnstɹəmənt ˈɛniwˌA.|ˌɪts ɐ blˈʌnt ˈɪnstɹəmənt ˈɛniwˌA.
+p294_292|p294|33|F|American|163|This could also affect the sentencing.|ðˌɪs kʊd ˈɔlsO əfˈɛkt ðə sˈɛntənsɪŋ.|ðˌɪs kʊd ˈɔlsQ əfˈɛkt ðə sˈɛntənsɪŋ.
+p294_301|p294|33|F|American|147|Their bid was a very good one.|ðˌɛɹ bˈɪd wʌz ɐ vˈɛɹi ɡˈʊd wˈʌn.|ðˌɛə bˈɪd wʌz ɐ vˈɛɹɪ ɡˈʊd wˈʌn.
+p294_323|p294|33|F|American|121|I wanted to drop out.|ˌI wˈɑntᵻd tə dɹˈɑp ˈWt.|ˌI wˈɒntᵻd tə dɹˈɒp ˈWt.
+p294_344|p294|33|F|American|125|Is a drug dealer?|ˌɪz ɐ dɹˈʌɡ dˈiləɹ?|ˌɪz ɐ dɹˈʌɡ dˈiləə?
+p294_346|p294|33|F|American|157|Yesterday, he was busy in his office.|jˈɛstəɹdˌA, hi wʌz bˈɪzi ɪn hɪz ˈɔfəs.|jˈɛstəədˌA, hɪ wʌz bˈɪzɪ ɪn hɪz ˈɔfəs.
+p301_006|p301|23|F|American|308|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p301_034|p301|23|F|American|238|I kept my side of the bargain.|ˌI kˈɛpt mI sˈId ʌv ðə bˈɑɹɡᵊn.|ˌI kˈɛpt mI sˈId ʌv ðə bˈɒəɡᵊn.
+p301_038|p301|23|F|American|197|That respect is missing in the Netherlands.|ðˈæt ɹəspˈɛkt ɪz mˈɪsɪŋ ɪn ðə nˈɛðəɹləndz.|ðˈat ɹəspˈɛkt ɪz mˈɪsɪŋ ɪn ðə nˈɛðəələndz.
+p301_052|p301|23|F|American|162|She is now planning a visit.|ʃˌi ɪz nˈW plˈænɪŋ ɐ vˈɪzət.|ʃˌi ɪz nˈW plˈanɪŋ ɐ vˈɪzət.
+p301_090|p301|23|F|American|196|We will learn lessons from what has happened.|wˌi wɪl lˈɜɹn lˈɛsənz fɹʌm wˌʌt hæz hˈæpənd.|wˌi wɪl lˈɜən lˈɛsənz fɹʌm wˌʌt haz hˈɑpənd.
+p301_097|p301|23|F|American|210|He was married with a young child.|hˌi wʌz mˈɛɹid wɪð ɐ jˈʌŋ ʧˈIld.|hˌi wʌz mˈeɹid wɪð ɐ jˈʌŋ ʧˈIld.
+p301_111|p301|23|F|American|299|The Labour Party's not downbeat, and neither is the Labour Government.|ðə lˈAbəɹ pˈɑɹTiz nˌɑt dˈWnbˌit, ænd nˈiðəɹ ɪz ðə lˈAbəɹ ɡˈʌvəɹnmənt.|ðə lˈAbəə pˈɒətiz nˌɒt dˈWnbˌit, ɑnd nˈiðəə ɪz ðə lˈAbəə ɡˈʌvəənmənt.
+p301_134|p301|23|F|American|244|No-one, however, was complacent about the size of the task.|nˌOwˈʌn, hWˈɛvəɹ, wʌz kəmplˈAsᵊnt əbˈWt ðə sˈIz ʌv ðə tˈæsk.|nˌQwˈʌn, hWˈɛvəə, wʌz kəmplˈAsᵊnt əbˈWt ðə sˈIz ʌv ðə tˈɑsk.
+p301_163|p301|23|F|American|181|This is a United Kingdom.|ðˌɪs ɪz ɐ junˈITᵻd kˈɪŋdəm.|ðˌɪs ɪz ɐ junˈItᵻd kˈɪŋdəm.
+p301_165|p301|23|F|American|180|I am aware that somebody made a threat.|ˌI ɐm əwˈɛɹ ðæt sˈʌmbədi mˌAd ɐ θɹˈɛt.|ˌI ɐm əwˈɛə ðat sˈʌmbədɪ mˌAd ɐ θɹˈɛt.
+p301_171|p301|23|F|American|217|The problem arises because he does so much.|ðə pɹˈɑbləm əɹˈIzᵻz bəkˈʌz hi dˈʌz sˌO mˈʌʧ.|ðə pɹˈɒbləm əɹˈIzᵻz bəkˈʌz hɪ dˈʌz sˌQ mˈʌʧ.
+p301_174|p301|23|F|American|185|What, then, is the real thing?|wˌʌt, ðˈɛn, ɪz ðə ɹˈiᵊl θˈɪŋ?|wˌʌt, ðˈɛn, ɪz ðə ɹˈiᵊl θˈɪŋ?
+p301_178|p301|23|F|American|200|The big issue for us is the review.|ðə bˈɪɡ ˈɪʃu fɔɹ ˌʌs ɪz ðə ɹəvjˈu.|ðə bˈɪɡ ˈɪʃu fɔə ˌʌs ɪz ðə ɹəvjˈu.
+p301_206|p301|23|F|American|249|It opens the door to the Champions League.|ˌɪt ˈOpᵊnz ðə dˈɔɹ tə ðə ʧˈæmpiənz lˈiɡ.|ˌɪt ˈQpᵊnz ðə dˈɔə tə ðə ʧˈampiənz lˈiɡ.
+p301_212|p301|23|F|American|252|Iain Duncan Smith is wrong.|ˈiən dˈʌŋkən smˈɪθ ɪz ɹˈɔŋ.|ˈiən dˈʌŋkən smˈɪθ ɪz ɹˈɔŋ.
+p301_214|p301|23|F|American|289|Meanwhile, the search continues for Ferguson's replacement.|mˈinhwˌIl, ðə sˈɜɹʧ kəntˈɪnjuz fɔɹ fˈɜɹɡəsənz ɹəplˈAsmᵊnt.|mˈinhwˌIl, ðə sˈɜəʧ kəntˈɪnjuz fɔə fˈɜəɡəsənz ɹəplˈAsmᵊnt.
+p301_234|p301|23|F|American|200|Hopefully, it will pay off for me.|hˈOpfᵊli, ɪt wɪl pˈA ˈɔf fɔɹ mˌi.|hˈQpfᵊlɪ, ɪt wɪl pˈA ˈɔf fɔə mˌi.
+p301_240|p301|23|F|American|270|The Tories election campaign has certainly been colourful.|ðə tˈɔɹiz əlˈɛkʃən kæmpˈAn hæz sˈɜɹtnli bɪn kˈʌləɹfᵊl.|ðə tˈɔɹiz əlˈɛkʃən kampˈAn haz sˈɜətnlɪ bɪn kˈʌləəfᵊl.
+p301_256|p301|23|F|American|224|Wagner was never like this.|wˈæɡnəɹ wʌz nˈɛvəɹ lˈIk ðˈɪs.|wˈaɡnəə wʌz nˈɛvəə lˈIk ðˈɪs.
+p301_267|p301|23|F|American|194|I do not own the vessel in question.|ˌI dˈu nˌɑt ˈOn ðə vˈɛsᵊl ɪn kwˈɛsʧᵊn.|ˌI dˈu nˌɒt ˈQn ðə vˈɛsᵊl ɪn kwˈɛsʧᵊn.
+p301_269|p301|23|F|American|226|I am not happy with proposals for widows.|ˌI ɐm nˌɑt hˈæpi wɪð pɹəpˈOzᵊlz fɔɹ wˈɪdOz.|ˌI ɐm nˌɒt hˈapɪ wɪð pɹəpˈQzᵊlz fɔə wˈɪdQz.
+p301_275|p301|23|F|American|186|I'd say we should give it a week.|ˌId sˈA wi ʃˌʊd ɡˈɪv ɪt ɐ wˈik.|ˌId sˈA wɪ ʃˌʊd ɡˈɪv ɪt ɐ wˈik.
+p301_281|p301|23|F|American|187|This will secure the future of our industry.|ðˌɪs wɪl səkjˈʊɹ ðə fjˈuʧəɹ ʌv ˌWəɹ ˈɪndəstɹi.|ðˌɪs wɪl səkjˈʊɹ ðə fjˈuʧəə ʌv ˌWəə ˈɪndəstɹɪ.
+p301_290|p301|23|F|American|221|Everything has been destroyed.|ˈɛvəɹiθˌɪŋ hæz bɪn dəstɹˈYd.|ˈɛvəɹiθˌɪŋ haz bɪn dəstɹˈYd.
+p301_292|p301|23|F|American|243|He is married, with one daughter, and lives in Kent.|hˌi ɪz mˈɛɹid, wɪð wˈʌn dˈɔTəɹ, ænd lˈɪvz ɪn kˈɛnt.|hˌi ɪz mˈeɹid, wɪð wˈʌn dˈɔtəə, ɑnd lˈɪvz ɪn kˈɛnt.
+p301_301|p301|23|F|American|244|But he was a full, working member of our staff.|bˌʌt hi wʌz ɐ fˈʊl, wˈɜɹkɪŋ mˈɛmbəɹ ʌv ˌWəɹ stˈæf.|bˌʌt hɪ wʌz ɐ fˈʊl, wˈɜəkɪŋ mˈɛmbəə ʌv ˌWəə stˈɑf.
+p301_323|p301|23|F|American|179|Not that Agassi was a believer.|nˌɑt ðæt ˈæɡæsi wʌz ɐ bəlˈivəɹ.|nˌɒt ðat ˈaɡɑsɪ wʌz ɐ bəlˈivəə.
+p301_344|p301|23|F|American|176|We were lucky to have survived.|wˌi wɜɹ lˈʌki tə hæv səɹvˈIvd.|wˌi wɜə lˈʌkɪ tə hav səəvˈIvd.
+p301_346|p301|23|F|American|243|At this level, you have all to perform well.|ˌæt ðɪs lˈɛvᵊl, ju hæv ˈɔl tə pəɹfˈɔɹm wˈɛl.|ˌat ðɪs lˈɛvᵊl, ju hav ˈɔl tə pəəfˈɔəm wˈɛl.
+p311_006|p311|21|M|American|338|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p311_034|p311|21|M|American|159|Suddenly, the rugby world had changed.|sˈʌdᵊnli, ðə ɹˈʌɡbi wˈɜɹld hæd ʧˈAnʤd.|sˈʌdᵊnlɪ, ðə ɹˈʌɡbɪ wˈɜəld had ʧˈAnʤd.
+p311_038|p311|21|M|American|168|That's what we're still trying to do.|ðˈæts wˌʌt wɪɹ stˈɪl tɹˈIɪŋ tə dˈu.|ðˈats wˌʌt wɪə stˈɪl tɹˈIɪŋ tə dˈu.
+p311_052|p311|21|M|American|141|This is a holy place.|ðˌɪs ɪz ɐ hˈOli plˈAs.|ðˌɪs ɪz ɐ hˈQlɪ plˈAs.
+p311_090|p311|21|M|American|143|It is a very special place.|ˌɪt ɪz ɐ vˈɛɹi spˈɛʃᵊl plˈAs.|ˌɪt ɪz ɐ vˈɛɹɪ spˈɛʃᵊl plˈAs.
+p311_097|p311|21|M|American|157|The initial report has been completed.|ði ɪnˈɪʃᵊl ɹəpˈɔɹt hæz bɪn kəmplˈiTᵻd.|ðɪ ɪnˈɪʃᵊl ɹəpˈɔət haz bɪn kəmplˈitᵻd.
+p311_111|p311|21|M|American|158|There could be no dispute about our history.|ðˌɛɹ kʊd bi nˈO dɪspjˈut əbˈWt ˌWəɹ hˈɪstəɹi.|ðˌɛə kʊd bɪ nˈQ dɪspjˈut əbˈWt ˌWəə hˈɪstəɹɪ.
+p311_134|p311|21|M|American|138|I could do a better job.|ˌI kʊd dˈu ɐ bˈɛTəɹ ʤˈɑb.|ˌI kʊd dˈu ɐ bˈɛtəə ʤˈɒb.
+p311_163|p311|21|M|American|255|In that case, the children were not missing.|ɪn ðˈæt kˈAs, ðə ʧˈɪldɹᵊn wɜɹ nˌɑt mˈɪsɪŋ.|ɪn ðˈat kˈAs, ðə ʧˈɪldɹᵊn wɜə nˌɒt mˈɪsɪŋ.
+p311_165|p311|21|M|American|132|There was nothing else to match it.|ðˌɛɹ wʌz nˈʌθɪŋ ˈɛls tə mˈæʧ ɪt.|ðˌɛə wʌz nˈʌθɪŋ ˈɛls tə mˈaʧ ɪt.
+p311_171|p311|21|M|American|161|I've thought a lot about the Commonwealths.|ˌIv θˈɔt ɐ lˈɑt əbˈWt ðə kˈɑmənwˌɛlθs.|ˌIv θˈɔt ɐ lˈɒt əbˈWt ðə kˈɒmənwˌɛlθs.
+p311_174|p311|21|M|American|167|The highest rate is in Glasgow.|ðə hˈIᵻst ɹˈAt ɪz ɪn ɡlˈæzɡˌO.|ðə hˈIᵻst ɹˈAt ɪz ɪn ɡlˈazɡˌQ.
+p311_178|p311|21|M|American|161|I was delighted with every one of them.|ˌI wʌz dəlˈITᵻd wɪð ˈɛvəɹi wˈʌn ʌv ðˌɛm.|ˌI wʌz dəlˈItᵻd wɪð ˈɛvəɹɪ wˈʌn ʌv ðˌɛm.
+p311_206|p311|21|M|American|140|This has been a shock.|ðˌɪs hæz bɪn ɐ ʃˈɑk.|ðˌɪs haz bɪn ɐ ʃˈɒk.
+p311_212|p311|21|M|American|157|But who will buy it?|bˌʌt hˌu wɪl bˈI ɪt?|bˌʌt hˌu wɪl bˈI ɪt?
+p311_214|p311|21|M|American|159|Openness is always the best way.|ˈOpənnəs ɪz ˈɔlwˌAz ðə bˈɛst wˈA.|ˈQpənnəs ɪz ˈɔlwˌAz ðə bˈɛst wˈA.
+p311_234|p311|21|M|American|187|Where do we go from here?|wˌɛɹ dˈu wi ɡˌO fɹʌm hˈɪɹ?|wˌɛə dˈu wɪ ɡˌQ fɹʌm hˈɪə?
+p311_240|p311|21|M|American|136|It's not that clear-cut.|ˌɪts nˌɑt ðæt klˌɪɹkˈʌt.|ˌɪts nˌɒt ðat klˌɪəkˈʌt.
+p311_256|p311|21|M|American|183|The performance was really, really immense.|ðə pəɹfˈɔɹməns wʌz ɹˈiᵊli, ɹˈiᵊli ɪmˈɛns.|ðə pəəfˈɔəməns wʌz ɹˈiᵊlɪ, ɹˈiᵊlɪ ɪmˈɛns.
+p311_267|p311|21|M|American|134|There is no signature.|ðˌɛɹ ɪz nˈO sˈɪɡnəʧəɹ.|ðˌɛə ɪz nˈQ sˈɪɡnəʧəə.
+p311_269|p311|21|M|American|114|The kids are paying the price.|ðə kˈɪdz ɑɹ pˈAɪŋ ðə pɹˈIs.|ðə kˈɪdz ɒə pˈAɪŋ ðə pɹˈIs.
+p311_275|p311|21|M|American|132|He will do very well.|hˌi wɪl dˈu vˈɛɹi wˈɛl.|hˌi wɪl dˈu vˈɛɹɪ wˈɛl.
+p311_281|p311|21|M|American|151|I am very happy with life.|ˌI ɐm vˈɛɹi hˈæpi wɪð lˈIf.|ˌI ɐm vˈɛɹɪ hˈapɪ wɪð lˈIf.
+p311_290|p311|21|M|American|149|I am not in denial.|ˌI ɐm nˌɑt ɪn dənˈIᵊl.|ˌI ɐm nˌɒt ɪn dənˈIᵊl.
+p311_292|p311|21|M|American|217|The attack was totally out of the blue.|ði ətˈæk wʌz tˈOTəli ˈWt ʌv ðə blˈu.|ðɪ ətˈak wʌz tˈQtəlɪ ˈWt ʌv ðə blˈu.
+p311_301|p311|21|M|American|156|He said he was sorry.|hˌi sˈɛd hi wʌz sˈɔɹi.|hˌi sˈɛd hɪ wʌz sˈɔɹɪ.
+p311_323|p311|21|M|American|132|It will make a huge difference.|ˌɪt wɪl mˌAk ɐ hjˈuʤ dˈɪfəɹəns.|ˌɪt wɪl mˌAk ɐ hjˈuʤ dˈɪfəɹəns.
+p311_344|p311|21|M|American|161|They will now get that support.|ðˌA wɪl nˈW ɡɛt ðˈæt səpˈɔɹt.|ðˌA wɪl nˈW ɡɛt ðˈat səpˈɔət.
+p311_346|p311|21|M|American|140|It seemed so personal.|ˌɪt sˈimd sˌO pˈɜɹsᵊnəl.|ˌɪt sˈimd sˌQ pˈɜəsᵊnəl.
+p326_006|p326|26|M|Australian|313|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p326_034|p326|26|M|Australian|168|At least two women were among those arrested.|ˌæt lˈist tˈu wˈɪmən wɜɹ əmˈʌŋ ðOz əɹˈɛstᵻd.|ˌat lˈist tˈu wˈɪmən wɜə əmˈʌŋ ðQz əɹˈɛstᵻd.
+p326_038|p326|26|M|Australian|147|She didn't tell us anything new.|ʃˌi dˈɪdᵊnt tˈɛl ˌʌs ˈɛniθˌɪŋ nˈu.|ʃˌi dˈɪdᵊnt tˈɛl ˌʌs ˈɛniθˌɪŋ nˈu.
+p326_052|p326|26|M|Australian|165|My position on the euro is quite clear.|mˌI pəzˈɪʃən ˌɔn ðə jˈʊɹO ɪz kwˈIt klˈɪɹ.|mˌI pəzˈɪʃən ˌɔn ðə jˈʊɹQ ɪz kwˈIt klˈɪə.
+p326_090|p326|26|M|Australian|153|There has been a sense of frustration.|ðˌɛɹ hæz bɪn ɐ sˈɛns ʌv fɹəstɹˈAʃən.|ðˌɛə haz bɪn ɐ sˈɛns ʌv fɹəstɹˈAʃən.
+p326_097|p326|26|M|Australian|196|Around the building, the atmosphere is brittle and hung over.|əɹˈWnd ðə bˈɪldɪŋ, ði ˈætməsfˌɪɹ ɪz bɹˈɪTᵊl ænd hˈʌŋ ˈOvəɹ.|əɹˈWnd ðə bˈɪldɪŋ, ðɪ ˈatməsfˌɪə ɪz bɹˈɪtᵊl ɑnd hˈʌŋ ˈQvəə.
+p326_111|p326|26|M|Australian|152|Hopefully they will turn out tonight.|hˈOpfᵊli ðA wɪl tˈɜɹn ˈWt tənˈIt.|hˈQpfᵊlɪ ðA wɪl tˈɜən ˈWt tənˈIt.
+p326_134|p326|26|M|Australian|174|That means no more taxation by stealth.|ðˈæt mˈinz nˈO mˈɔɹ tæksˈAʃən bI stˈɛlθ.|ðˈat mˈinz nˈQ mˈɔə taksˈAʃən bI stˈɛlθ.
+p326_163|p326|26|M|Australian|129|It's always a rehearsal.|ˌɪts ˈɔlwˌAz ɐ ɹəhˈɜɹsᵊl.|ˌɪts ˈɔlwˌAz ɐ ɹəhˈɜəsᵊl.
+p326_165|p326|26|M|Australian|120|We all have to look in the mirror.|wˌi ˈɔl hæv tə lˈʊk ɪn ðə mˈɪɹəɹ.|wˌi ˈɔl hav tə lˈʊk ɪn ðə mˈɪɹəə.
+p326_171|p326|26|M|Australian|141|Tourism continues to struggle.|tˈʊɹˌɪzəm kəntˈɪnjuz tə stɹˈʌɡᵊl.|tˈʊɹˌɪzəm kəntˈɪnjuz tə stɹˈʌɡᵊl.
+p326_174|p326|26|M|Australian|170|We are already under pressure.|wˌi ɑɹ ˌɔlɹˈɛdi ˈʌndəɹ pɹˈɛʃəɹ.|wˌi ɒə ˌɔlɹˈɛdɪ ˈʌndəə pɹˈɛʃəə.
+p326_178|p326|26|M|Australian|194|THE US is a diverse and colourful nation.|ðə jˌuˈɛs ɪz ɐ dəvˈɜɹs ænd kˈʌləɹfᵊl nˈAʃən.|ðə jˌuˈɛs ɪz ɐ dəvˈɜəs ɑnd kˈʌləəfᵊl nˈAʃən.
+p326_206|p326|26|M|Australian|132|In the old days, it was easy.|ɪn ði ˈOld dˈAz, ɪt wʌz ˈizi.|ɪn ðɪ ˈQld dˈAz, ɪt wʌz ˈizɪ.
+p326_212|p326|26|M|Australian|144|His style is suited to Scottish football.|hˌɪz stˈIl ɪz sˈuTᵻd tə skˈɑTɪʃ fˈʊtbˌɔl.|hˌɪz stˈIl ɪz sˈutᵻd tə skˈɒtɪʃ fˈʊtbˌɔl.
+p326_214|p326|26|M|Australian|109|It's not long enough.|ˌɪts nˌɑt lˈɔŋ ɪnˈʌf.|ˌɪts nˌɒt lˈɔŋ ɪnˈʌf.
+p326_234|p326|26|M|Australian|155|There are no easy solutions to this problem.|ðˌɛɹ ɑɹ nˈO ˈizi səlˈuʃənz tə ðɪs pɹˈɑbləm.|ðˌɛə ɒə nˈQ ˈizɪ səlˈuʃənz tə ðɪs pɹˈɒbləm.
+p326_240|p326|26|M|Australian|182|The Allies intend to maintain the average.|ði ˈælˌIz ɪntˈɛnd tə mAntˈAn ði ˈævəɹɪʤ.|ðɪ ˈalˌIz ɪntˈɛnd tə mAntˈAn ðɪ ˈavəɹɪʤ.
+p326_256|p326|26|M|Australian|151|My game just seems to keep on improving.|mˌI ɡˈAm ʤˈʌst sˈimz tə kˈip ˌɔn ɪmpɹˈuvɪŋ.|mˌI ɡˈAm ʤˈʌst sˈimz tə kˈip ˌɔn ɪmpɹˈuvɪŋ.
+p326_267|p326|26|M|Australian|186|It should not lose out in any way.|ˌɪt ʃˌʊd nˌɑt lˈuz ˈWt ɪn ˈɛni wˈA.|ˌɪt ʃˌʊd nˌɒt lˈuz ˈWt ɪn ˈɛnɪ wˈA.
+p326_269|p326|26|M|Australian|189|It will not be a long campaign.|ˌɪt wɪl nˌɑt bi ɐ lˈɔŋ kæmpˈAn.|ˌɪt wɪl nˌɒt bɪ ɐ lˈɔŋ kampˈAn.
+p326_275|p326|26|M|Australian|127|Was it just negligent.|wˌʌz ɪt ʤˈʌst nˈɛɡləʤᵊnt.|wˌʌz ɪt ʤˈʌst nˈɛɡləʤᵊnt.
+p326_281|p326|26|M|Australian|170|Mr Burrell was arrested almost a year ago.|mˈɪstəɹ bˈɜɹᵊl wʌz əɹˈɛstᵻd ˈɔlmOst ɐ jˈɪɹ əɡˈO.|mˈɪstəə bˈɜəᵊl wʌz əɹˈɛstᵻd ˈɔlmQst ɐ jˈɪə əɡˈQ.
+p326_290|p326|26|M|Australian|115|Well, was it?|wˈɛl, wʌz ɪt?|wˈɛl, wʌz ɪt?
+p326_292|p326|26|M|Australian|166|The problems are a result of that shortfall.|ðə pɹˈɑbləmz ɑɹ ɐ ɹəzˈʌlt ʌv ðˈæt ʃˈɔɹtfˌɔl.|ðə pɹˈɒbləmz ɒə ɐ ɹəzˈʌlt ʌv ðˈat ʃˈɔətfˌɔl.
+p326_301|p326|26|M|Australian|127|English is the language of pop music.|ˈɪŋɡlɪʃ ɪz ðə lˈæŋɡwɪʤ ʌv pˈɑp mjˈuzɪk.|ˈɪŋɡlɪʃ ɪz ðə lˈaŋɡwɪʤ ʌv pˈɒp mjˈuzɪk.
+p326_323|p326|26|M|Australian|134|I don't want to change anything.|ˌI dˈOnt wˈɑnt tə ʧˈAnʤ ˈɛniθˌɪŋ.|ˌI dˈQnt wˈɒnt tə ʧˈAnʤ ˈɛniθˌɪŋ.
+p326_344|p326|26|M|Australian|170|The then secretary was not amused.|ðə ðˈɛn sˈɛkɹətˌɛɹi wʌz nˌɑt əmjˈuzd.|ðə ðˈɛn sˈɛkɹətˌɛɹɪ wʌz nˌɒt əmjˈuzd.
+p326_346|p326|26|M|Australian|180|It is also claimed that he was murdered.|ˌɪt ɪz ˈɔlsO klˈAmd ðæt hi wʌz mˈɜɹdəɹd.|ˌɪt ɪz ˈɔlsQ klˈAmd ðat hɪ wʌz mˈɜədəəd.
+p335_006|p335|25|F|NewZealand|390|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p335_034|p335|25|F|NewZealand|192|There are some serious ethical issues involved.|ðˌɛɹ ɑɹ sˌʌm sˈɪɹiəs ˈɛθəkəl ˈɪʃjuz ɪnvˈɑlvd.|ðˌɛə ɒə sˌʌm sˈɪɹiəs ˈɛθəkəl ˈɪʃjuz ɪnvˈɒlvd.
+p335_038|p335|25|F|NewZealand|131|Who does he think will win?|hˌu dˈʌz hi θˈɪŋk wɪl wˈɪn?|hˌu dˈʌz hɪ θˈɪŋk wɪl wˈɪn?
+p335_052|p335|25|F|NewZealand|136|I would not want to be young again.|ˌI wʊd nˌɑt wˈɑnt tə bi jˈʌŋ əɡˈɛn.|ˌI wʊd nˌɒt wˈɒnt tə bɪ jˈʌŋ əɡˈɛn.
+p335_090|p335|25|F|NewZealand|157|His team management was protective.|hˌɪz tˈim mˈænɪʤmənt wʌz pɹətˈɛktɪv.|hˌɪz tˈim mˈɑnɪʤmənt wʌz pɹətˈɛktɪv.
+p335_097|p335|25|F|NewZealand|140|You can expect a hell of a fuss.|jˌu kæn ɪkspˈɛkt ɐ hˈɛl ʌv ɐ fˈʌs.|jˌu kan ɪkspˈɛkt ɐ hˈɛl ʌv ɐ fˈʌs.
+p335_111|p335|25|F|NewZealand|119|It is not fair.|ˌɪt ɪz nˌɑt fˈɛɹ.|ˌɪt ɪz nˌɒt fˈɛə.
+p335_134|p335|25|F|NewZealand|166|We are trying to clarify the issues.|wˌi ɑɹ tɹˈIɪŋ tə klˈɛɹəfˌI ði ˈɪʃjuz.|wˌi ɒə tɹˈIɪŋ tə klˈɛɹəfˌI ðɪ ˈɪʃjuz.
+p335_163|p335|25|F|NewZealand|162|But the price has been very high.|bˌʌt ðə pɹˈIs hæz bɪn vˈɛɹi hˈI.|bˌʌt ðə pɹˈIs haz bɪn vˈɛɹɪ hˈI.
+p335_165|p335|25|F|NewZealand|147|That nation is South Africa.|ðˈæt nˈAʃən ɪz sˈWθ ˈæfɹəkə.|ðˈat nˈAʃən ɪz sˈWθ ˈɑfɹəkə.
+p335_171|p335|25|F|NewZealand|125|There's still time for that.|ðˌɛɹz stˈɪl tˈIm fɔɹ ðˈæt.|ðˌɛəz stˈɪl tˈIm fɔə ðˈat.
+p335_174|p335|25|F|NewZealand|141|It was an empowering journey.|ˌɪt wʌz ɐn ɪmpˈWəɹɪŋ ʤˈɜɹni.|ˌɪt wʌz ɐn ɪmpˈWəɹɪŋ ʤˈɜənɪ.
+p335_178|p335|25|F|NewZealand|230|Market research indicates that this is not feasible.|mˈɑɹkət ɹˈisˌɜɹʧ ˈɪndəkˌAts ðæt ðɪs ɪz nˌɑt fˈizəbᵊl.|mˈɒəkət ɹˈisˌɜəʧ ˈɪndəkˌAts ðat ðɪs ɪz nˌɒt fˈizəbᵊl.
+p335_206|p335|25|F|NewZealand|161|The text is reduced to bubbles.|ðə tˈɛkst ɪz ɹədˈust tə bˈʌbᵊlz.|ðə tˈɛkst ɪz ɹəʤˈust tə bˈʌbᵊlz.
+p335_212|p335|25|F|NewZealand|127|We are not ruling it out.|wˌi ɑɹ nˌɑt ɹˈulɪŋ ɪt ˈWt.|wˌi ɒə nˌɒt ɹˈulɪŋ ɪt ˈWt.
+p335_214|p335|25|F|NewZealand|155|That is not an easy thing.|ðˈæt ɪz nˌɑt ɐn ˈizi θˈɪŋ.|ðˈat ɪz nˌɒt ɐn ˈizɪ θˈɪŋ.
+p335_234|p335|25|F|NewZealand|232|We lost our composure towards the interval, he said.|wˌi lˈɔst ˌWəɹ kəmpˈOʒəɹ tˈɔɹdz ði ˈɪntəɹvᵊl, hi sˈɛd.|wˌi lˈɔst ˌWəə kəmpˈQʒəə tˈɔədz ðɪ ˈɪntəəvᵊl, hɪ sˈɛd.
+p335_240|p335|25|F|NewZealand|172|EMI is a prime example.|ˌiˌɛmˈI ɪz ɐ pɹˈIm ɪɡzˈæmpəl.|ˌiˌɛmˈI ɪz ɐ pɹˈIm ɪɡzˈampəl.
+p335_256|p335|25|F|NewZealand|236|He was my big brother, my father, my grandfather.|hˌi wʌz mI bˈɪɡ bɹˈʌðəɹ, mI fˈɑðəɹ, mI ɡɹˈændfˌɑðəɹ.|hˌi wʌz mI bˈɪɡ bɹˈʌðəə, mI fˈɒðəə, mI ɡɹˈɑndfˌɒðəə.
+p335_267|p335|25|F|NewZealand|205|We will build upon the basic state pension.|wˌi wɪl bˈɪld əpˈɑn ðə bˈAsɪk stˈAt pˈɛnʃən.|wˌi wɪl bˈɪld əpˈɒn ðə bˈAsɪk stˈAt pˈɛnʃən.
+p335_269|p335|25|F|NewZealand|146|Nothing can bring back their son.|nˈʌθɪŋ kæn bɹˈɪŋ bˈæk ðɛɹ sˈʌn.|nˈʌθɪŋ kan bɹˈɪŋ bˈak ðɛə sˈʌn.
+p335_275|p335|25|F|NewZealand|234|Princess Margaret is being buried on that day.|pɹˈɪnsɛs mˈɑɹɡɹət ɪz bˈiɪŋ bˈɛɹid ˌɔn ðˈæt dˈA.|pɹˈɪnsɛs mˈɒəɡɹət ɪz bˈiɪŋ bˈɛɹid ˌɔn ðˈat dˈA.
+p335_281|p335|25|F|NewZealand|218|Government sources said, It is building up.|ɡˈʌvəɹnmənt sˈɔɹsᵻz sˈɛd, ˌɪt ɪz bˈɪldɪŋ ˌʌp.|ɡˈʌvəənmənt sˈɔəsᵻz sˈɛd, ˌɪt ɪz bˈɪldɪŋ ˌʌp.
+p335_290|p335|25|F|NewZealand|177|He did not oppose the divorce.|hˌi dˈɪd nˌɑt əpˈOz ðə dəvˈɔɹs.|hˌi dˈɪd nˌɒt əpˈQz ðə dəvˈɔəs.
+p335_292|p335|25|F|NewZealand|223|There are so many people to thank.|ðˌɛɹ ɑɹ sˌO mˈɛni pˈipᵊl tə θˈæŋk.|ðˌɛə ɒə sˌQ mˈɛnɪ pˈipᵊl tə θˈaŋk.
+p335_301|p335|25|F|NewZealand|283|Clearly, she says, she would never resort to such devices.|klˈɪɹli, ʃi sˈɛz, ʃi wʊd nˈɛvəɹ ɹəzˈɔɹt tə sˈʌʧ dəvˈIsᵻz.|klˈɪəlɪ, ʃɪ sˈɛz, ʃɪ wʊd nˈɛvəə ɹəzˈɔət tə sˈʌʧ dəvˈIsᵻz.
+p335_323|p335|25|F|NewZealand|223|And who were they anyway, beforehand?|ˌænd hˌu wɜɹ ðA ˈɛniwˌA, bəfˈɔɹhˌænd?|ˌɑnd hˌu wɜə ðA ˈɛniwˌA, bəfˈɔəhˌɑnd?
+p335_344|p335|25|F|NewZealand|127|They are the heroes.|ðˌA ɑɹ ðə hˈɪɹOz.|ðˌA ɒə ðə hˈɪəQz.
+p335_346|p335|25|F|NewZealand|150|We have rebuilt and reformed.|wˌi hæv ɹibˈɪlt ænd ɹəfˈɔɹmd.|wˌi hav ɹibˈɪlt ɑnd ɹəfˈɔəmd.
+p345_006|p345|22|M|American|322|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p345_034|p345|22|M|American|164|We had to laugh.|wˌi hæd tə lˈæf.|wˌi had tə lˈɑf.
+p345_038|p345|22|M|American|149|I'd rather be singing Verdi.|ˌId ɹˈæðəɹ bi sˈɪŋɪŋ vˈɜɹdi.|ˌId ɹˈaðəə bɪ sˈɪŋɪŋ vˈɜədɪ.
+p345_052|p345|22|M|American|117|It's a question of fashion.|ˌɪts ɐ kwˈɛsʧᵊn ʌv fˈæʃən.|ˌɪts ɐ kwˈɛsʧᵊn ʌv fˈaʃən.
+p345_090|p345|22|M|American|127|That, though, is an old story.|ðˌæt, ðˌO, ɪz ɐn ˈOld stˈɔɹi.|ðˌat, ðˌQ, ɪz ɐn ˈQld stˈɔɹɪ.
+p345_097|p345|22|M|American|138|So far this season this approach is working.|sˌO fˈɑɹ ðɪs sˈizᵊn ðɪs əpɹˈOʧ ɪz wˈɜɹkɪŋ.|sˌQ fˈɒə ðɪs sˈizᵊn ðɪs əpɹˈQʧ ɪz wˈɜəkɪŋ.
+p345_111|p345|22|M|American|161|They were back in favour with the SAC.|ðˌA wɜɹ bˈæk ɪn fˈAvəɹ wɪð ðə sˈæk.|ðˌA wɜə bˈak ɪn fˈAvəə wɪð ðə sˈak.
+p345_134|p345|22|M|American|153|The shooting created panic in the street.|ðə ʃˈuTɪŋ kɹiˈATᵻd pˈænɪk ɪn ðə stɹˈit.|ðə ʃˈutɪŋ kɹiˈAtᵻd pˈanɪk ɪn ðə stɹˈit.
+p345_163|p345|22|M|American|131|IT takes the biscuit.|ˈɪt tˈAks ðə bˈɪskət.|ˈɪt tˈAks ðə bˈɪskət.
+p345_165|p345|22|M|American|158|We don't have a solution to the problem.|wˌi dˈOnt hæv ɐ səlˈuʃən tə ðə pɹˈɑbləm.|wˌi dˈQnt hav ɐ səlˈuʃən tə ðə pɹˈɒbləm.
+p345_171|p345|22|M|American|147|It is a hobby for me.|ˌɪt ɪz ɐ hˈɑbi fɔɹ mˌi.|ˌɪt ɪz ɐ hˈɒbɪ fɔə mˌi.
+p345_174|p345|22|M|American|139|Bombing is the easy option.|bˈɑmɪŋ ɪz ði ˈizi ˈɑpʃən.|bˈɒmɪŋ ɪz ðɪ ˈizɪ ˈɒpʃən.
+p345_178|p345|22|M|American|137|Now, it's all right.|nˈW, ɪts ˈɔl ɹˈIt.|nˈW, ɪts ˈɔl ɹˈIt.
+p345_206|p345|22|M|American|110|Then another one came.|ðˈɛn ənˈʌðəɹ wˈʌn kˈAm.|ðˈɛn ənˈʌðəə wˈʌn kˈAm.
+p345_212|p345|22|M|American|145|He would have come into the house.|hˌi wʊd hæv kˈʌm ˈɪntu ðə hˈWs.|hˌi wʊd hav kˈʌm ˈɪntu ðə hˈWs.
+p345_214|p345|22|M|American|145|It happens in real life.|ˌɪt hˈæpənz ɪn ɹˈiᵊl lˈIf.|ˌɪt hˈapənz ɪn ɹˈiᵊl lˈIf.
+p345_234|p345|22|M|American|178|That is not an easy thing.|ðˈæt ɪz nˌɑt ɐn ˈizi θˈɪŋ.|ðˈat ɪz nˌɒt ɐn ˈizɪ θˈɪŋ.
+p345_240|p345|22|M|American|113|There are two options.|ðˌɛɹ ɑɹ tˈu ˈɑpʃənz.|ðˌɛə ɒə tˈu ˈɒpʃənz.
+p345_256|p345|22|M|American|136|You've got to fight to stay up.|jˌuv ɡɑt tə fˈIt tə stˈA ˌʌp.|jˌuv ɡɒt tə fˈIt tə stˈA ˌʌp.
+p345_267|p345|22|M|American|151|Her presence was almost everywhere.|hˌɜɹ pɹˈɛzᵊns wʌz ˈɔlmOst ˈɛvɹiwˌɛɹ.|hˌɜə pɹˈɛzᵊns wʌz ˈɔlmQst ˈɛvɹiwˌɛə.
+p345_269|p345|22|M|American|268|It doesn't make a whole lot of difference.|ˌɪt dˈʌzᵊnt mˌAk ɐ hˈOl lˈɑt ʌv dˈɪfəɹəns.|ˌɪt dˈʌzᵊnt mˌAk ɐ hˈQl lˈɒt ʌv dˈɪfəɹəns.
+p345_275|p345|22|M|American|271|Anyone else can apply.|ˈɛniwˌʌn ˈɛls kæn əplˈI.|ˈɛniwˌʌn ˈɛls kan əplˈI.
+p345_281|p345|22|M|American|277|It could be a danger.|ˌɪt kʊd bi ɐ dˈAnʤəɹ.|ˌɪt kʊd bɪ ɐ dˈAnʤəə.
+p345_290|p345|22|M|American|126|It starts to get you down.|ˌɪt stˈɑɹts tə ɡɛt ju dˌWn.|ˌɪt stˈɒəts tə ɡɛt ju dˌWn.
+p345_301|p345|22|M|American|153|It will be extremely difficult for him.|ˌɪt wɪl bi ɪkstɹˈimli dˈɪfəkəlt fɔɹ hˌɪm.|ˌɪt wɪl bɪ ɪkstɹˈimlɪ dˈɪfəkəlt fɔə hˌɪm.
+p345_323|p345|22|M|American|174|She added, The sheriff was obviously frustrated.|ʃˌi ˈædᵻd, ðə ʃˈɛɹəf wʌz ˈɑbviəsli fɹˈʌstɹˌATᵻd.|ʃˌi ˈadᵻd, ðə ʃˈɛɹəf wʌz ˈɒbviəslɪ fɹˈʌstɹˌAtᵻd.
+p345_344|p345|22|M|American|128|We live in shorthand.|wˌi lˈɪv ɪn ʃˈɔɹthˌænd.|wˌi lˈɪv ɪn ʃˈɔəthˌɑnd.
+p345_346|p345|22|M|American|137|Spent three months alone at sea.|spˈɛnt θɹˈi mˈʌnθs əlˈOn æt sˈi.|spˈɛnt θɹˈi mˈʌnθs əlˈQn at sˈi.
+p347_006|p347|26|M|SouthAfrican|309|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
+p347_034|p347|26|M|SouthAfrican|151|That didn't happen for two reasons.|ðˈæt dˈɪdᵊnt hˈæpən fɔɹ tˈu ɹˈizᵊnz.|ðˈat dˈɪdᵊnt hˈapən fɔə tˈu ɹˈizᵊnz.
+p347_038|p347|26|M|SouthAfrican|140|We have nothing to say about that.|wˌi hæv nˈʌθɪŋ tə sˈA əbˈWt ðˈæt.|wˌi hav nˈʌθɪŋ tə sˈA əbˈWt ðˈat.
+p347_052|p347|26|M|SouthAfrican|104|My parents are exhausted.|mˌI pˈɛɹᵊnts ɑɹ ɪɡzˈɔstᵻd.|mˌI pˈɛəᵊnts ɒə ɪɡzˈɔstᵻd.
+p347_090|p347|26|M|SouthAfrican|136|It is a hangover effect.|ˌɪt ɪz ɐ hˈæŋˌOvəɹ əfˈɛkt.|ˌɪt ɪz ɐ hˈaŋˌQvəə əfˈɛkt.
+p347_097|p347|26|M|SouthAfrican|166|There was no option.|ðˌɛɹ wʌz nˈO ˈɑpʃən.|ðˌɛə wʌz nˈQ ˈɒpʃən.
+p347_111|p347|26|M|SouthAfrican|174|We have to reinforce the pressure on Iraq.|wˌi hæv tə ɹˌiənfˈɔɹs ðə pɹˈɛʃəɹ ˌɔn ɪɹˈɑk.|wˌi hav tə ɹˌiənfˈɔəs ðə pɹˈɛʃəə ˌɔn ɪəˈɒk.
+p347_134|p347|26|M|SouthAfrican|153|This year it will be Billy Crystal.|ðˌɪs jˈɪɹ ɪt wɪl bi bˈɪli kɹˈɪstᵊl.|ðˌɪs jˈɪə ɪt wɪl bɪ bˈɪlɪ kɹˈɪstᵊl.
+p347_163|p347|26|M|SouthAfrican|149|We offered something different.|wˌi ˈɔfəɹd sˈʌmθˌɪŋ dˈɪfəɹənt.|wˌi ˈɔfəəd sˈʌmθˌɪŋ dˈɪfəɹənt.
+p347_165|p347|26|M|SouthAfrican|144|They won the trophy in the Hoops.|ðˌA wˈʌn ðə tɹˈOfi ɪn ðə hˈups.|ðˌA wˈʌn ðə tɹˈQfɪ ɪn ðə hˈups.
+p347_171|p347|26|M|SouthAfrican|166|British officials said they could not say.|bɹˈɪTɪʃ əfˈɪʃᵊlz sˈɛd ðA kʊd nˌɑt sˈA.|bɹˈɪtɪʃ əfˈɪʃᵊlz sˈɛd ðA kʊd nˌɒt sˈA.
+p347_174|p347|26|M|SouthAfrican|112|I didn't mean to kill her.|ˌI dˈɪdᵊnt mˈin tə kˈɪl hˌɜɹ.|ˌI dˈɪdᵊnt mˈin tə kˈɪl hˌɜə.
+p347_178|p347|26|M|SouthAfrican|155|It's a flourishing and beautiful city.|ˌɪts ɐ flˈɜɹɪʃɪŋ ænd bjˈuTəfəl sˈɪTi.|ˌɪts ɐ flˈɜɹɪʃɪŋ ɑnd bjˈutəfəl sˈɪtɪ.
+p347_206|p347|26|M|SouthAfrican|164|He was convicted at Glasgow Sheriff Court.|hˌi wʌz kənvˈɪktᵻd æt ɡlˈæzɡˌO ʃˈɛɹəf kˈɔɹt.|hˌi wʌz kənvˈɪktᵻd at ɡlˈazɡˌQ ʃˈɛɹəf kˈɔət.
+p347_212|p347|26|M|SouthAfrican|209|I've invented a village in East Lothian.|ˌIv ɪnvˈɛntᵻd ɐ vˈɪlɪʤ ɪn ˈist lˈOðiən.|ˌIv ɪnvˈɛntᵻd ɐ vˈɪlɪʤ ɪn ˈist lˈQðiən.
+p347_214|p347|26|M|SouthAfrican|185|He has lost confidence and weight.|hˌi hæz lˈɔst kˈɑnfədᵊns ænd wˈAt.|hˌi haz lˈɔst kˈɒnfədᵊns ɑnd wˈAt.
+p347_234|p347|26|M|SouthAfrican|163|There were two things going on at once.|ðˌɛɹ wɜɹ tˈu θˈɪŋz ɡˈOɪŋ ˌɔn æt wˈʌns.|ðˌɛə wɜə tˈu θˈɪŋz ɡˈQɪŋ ˌɔn at wˈʌns.
+p347_240|p347|26|M|SouthAfrican|123|This is the subway.|ðˌɪs ɪz ðə sˈʌbwˌA.|ðˌɪs ɪz ðə sˈʌbwˌA.
+p347_256|p347|26|M|SouthAfrican|233|THE headless man has finally developed a face.|ðə hˈɛdləs mˈæn hæz fˈInᵊli dəvˈɛləpt ɐ fˈAs.|ðə hˈɛdləs mˈan haz fˈInᵊlɪ dəvˈɛləpt ɐ fˈAs.
+p347_267|p347|26|M|SouthAfrican|190|I'm quite embarrassed and ashamed of doing that.|ˌIm kwˈIt əmbˈɛɹəst ænd əʃˈAmd ʌv dˈuɪŋ ðˈæt.|ˌIm kwˈIt əmbˈɛɹəst ɑnd əʃˈAmd ʌv dˈuɪŋ ðˈat.
+p347_269|p347|26|M|SouthAfrican|140|How much of a cop out is that?|hˌW mˈʌʧ ʌv ɐ kˈɑp ˈWt ɪz ðˈæt?|hˌW mˈʌʧ ʌv ɐ kˈɒp ˈWt ɪz ðˈat?
+p347_275|p347|26|M|SouthAfrican|153|It is a very interesting subject.|ˌɪt ɪz ɐ vˈɛɹi ˈɪntɹəstɪŋ sˈʌbʤɛkt.|ˌɪt ɪz ɐ vˈɛɹɪ ˈɪntɹəstɪŋ sˈʌbʤɛkt.
+p347_281|p347|26|M|SouthAfrican|144|I am a committed European.|ˌI ɐm ɐ kəmˈɪTᵻd jˌʊɹəpˈiən.|ˌI ɐm ɐ kəmˈɪtᵻd jˌʊɹəpˈiən.
+p347_290|p347|26|M|SouthAfrican|121|Debbie Harry was cool.|dˈɛbi hˈɛɹi wʌz kˈul.|dˈɛbɪ hˈɛɹɪ wʌz kˈul.
+p347_292|p347|26|M|SouthAfrican|142|Receiving this medal is an honour.|ɹᵻsˈivɪŋ ðɪs mˈɛdᵊl ɪz ɐn ˈɑnəɹ.|ɹᵻsˈivɪŋ ðɪs mˈɛdᵊl ɪz ɐn ˈɒnəə.
+p347_301|p347|26|M|SouthAfrican|108|I will carry on.|ˌI wɪl kˈɛɹi ˌɔn.|ˌI wɪl kˈɛɹɪ ˌɔn.
+p347_323|p347|26|M|SouthAfrican|206|But even without either, Glasgow will be outstanding.|bˌʌt ˈivən wɪðˈWt ˈiðəɹ, ɡlˈæzɡˌO wɪl bi ˌWtstˈændɪŋ.|bˌʌt ˈivən wɪðˈWt ˈiðəə, ɡlˈazɡˌQ wɪl bɪ ˌWtstˈɑndɪŋ.
+p347_344|p347|26|M|SouthAfrican|155|It is very much a matter for them.|ˌɪt ɪz vˈɛɹi mˈʌʧ ɐ mˈæTəɹ fɔɹ ðˌɛm.|ˌɪt ɪz vˈɛɹɪ mˈʌʧ ɐ mˈatəə fɔə ðˌɛm.
+p347_346|p347|26|M|SouthAfrican|137|His name is Michael Owen.|hˌɪz nˈAm ɪz mˈIkᵊl ˈOɪn.|hˌɪz nˈAm ɪz mˈIkᵊl ˈQɪn.
