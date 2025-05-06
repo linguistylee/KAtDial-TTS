@@ -1,2 +1,2 @@
-utterance_id|text|us_ipa|uk_ipa_KArtDial
-ex001|The proposals are to be debated on Monday by city councillors.|ðə pɹəpˈoʊzəlz ɑːɹ təbi dᵻbˈeɪɾᵻd ˌɔn mˈʌndeɪ baɪ sˈɪɾi kˈaʊnsɪlɚz.|ðə pɹəpˈəʊzəlz ɒːə təbɪ dᵻbˈeɪtᵻd ˌɔn mˈʌndeɪ baɪ sˈɪtɪ kˈaʊnsɪləz.
+utterance_id|text|us_ipa_Misaki|uk_ipa_KArtDial
+ex001|The proposals are to be debated on Monday by city councillors.|ðə pɹəpˈOzᵊlz ɑɹ tə bi dᵻbˈATᵻd ˌɔn mˈʌndˌA bI sˈɪTi kˈWnsᵊləɹz.|ðə pɹəpˈQzᵊlz ɒə tə bɪ dᵻbˈAtᵻd ˌɔn mˈʌndˌA bI sˈɪtɪ kˈWnsᵊləəz.
