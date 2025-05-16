@@ -1,4 +1,4 @@
-utterance_id|speaker_id|age|sex|language|text_id|text|us_ipa|uk_ipa_KArtDial
+utterance_id|speaker_id|age|sex|language|text_id|text|us_ipa|uk_ipa_KAtDial
 p225_006|p225|23|F|English|358|When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɑps ɪn ði ˈɛɹ, ðA ˈækt æz ɐ pɹˈɪzəm ænd fˈɔɹm ɐ ɹˈAnbˌO.|wˌɛn ðə sˈʌnlˌIt stɹˈIks ɹˈAndɹˌɒps ɪn ðɪ ˈɛə, ðA ˈakt az ɐ pɹˈɪzəm ɑnd fˈɔəm ɐ ɹˈAnbˌQ.
 p225_038|p225|23|F|English|157|Diving is no part of football.|dˈIvɪŋ ɪz nˈO pˈɑɹt ʌv fˈʊtbˌɔl.|dˈIvɪŋ ɪz nˈQ pˈɒət ʌv fˈʊtbˌɔl.
 p225_052|p225|23|F|English|210|Already, he has been a tremendous influence in the dressing room.|ˌɔlɹˈɛdi, hi hæz bɪn ɐ tɹəmˈɛndəs ˈɪnflʊəns ɪn ðə dɹˈɛsɪŋ ɹˈum.|ˌɔlɹˈɛdɪ, hɪ haz bɪn ɐ tɹəmˈɛndəs ˈɪnflʊəns ɪn ðə dɹˈɛsɪŋ ɹˈum.
