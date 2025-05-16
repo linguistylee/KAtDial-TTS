@@ -1,8 +1,8 @@
-# KArtDial-TTS  
-**Knowledge-driven Articulatory Dialectal Text-to-Speech**  
+# KAtDial-TTS  
+**Knowledge-driven Attribute Dialectal Text-to-Speech**  
 USC Signal Analysis and Interpretation Laboratory (SAIL)
 
-KArtDial-TTS is a rule-based phonological transformation system that generates aligned phoneme transcriptions between American English (SAE) and British English (SBE). It is designed for dialect-aware text-to-speech (TTS) synthesis pipelines and preserves segment-level alignment for duration modeling.
+KAtDial-TTS is a rule-based phonological transformation system that generates aligned phoneme transcriptions between American English (SAE) and British English (SBE). It is designed for dialect-aware text-to-speech (TTS) synthesis pipelines and preserves segment-level alignment for duration modeling.
 
 ---
 
@@ -23,7 +23,7 @@ KArtDial-TTS is a rule-based phonological transformation system that generates a
 ## 📁 Repository Structure
 
 <pre>
-KArtDial-TTS/
+KAtDial-TTS/
 ├── examples/
 │   ├── example_alignment.txt
 │   ├── ex001_us.wav
@@ -40,7 +40,7 @@ KArtDial-TTS/
 
 ---
 
-## 🎧 Example: US–UK IPA Alignment via KArtDial
+## 🎧 Example: US–UK IPA Alignment via KAtDial
 
 This example demonstrates rule-based phonological conversion from American English (SAE) to British English (SBE) using the Misaki phoneme set as input.
 
@@ -58,7 +58,7 @@ This example demonstrates rule-based phonological conversion from American Engli
 Click to listen to the US and UK versions produced from aligned phoneme transcriptions:
 
 - 🎧 [ex001_us.wav](examples/ex001_us.wav) — American English (SAE)
-- 🎧 [ex001_uk.wav](examples/ex001_uk.wav) — British English (SBE, KArtDial-converted)
+- 🎧 [ex001_uk.wav](examples/ex001_uk.wav) — British English (SBE, KAtDial-converted)
 
 ---
 
@@ -78,12 +78,12 @@ Click to listen to the US and UK versions produced from aligned phoneme transcri
 
 ## 📚 Citation
 
-If you use KArtDial-TTS, please cite:
+If you use KAtDial-TTS, please cite:
 
 ```bibtex
 @misc{KArtDialTTS,
   author       = {Lee, Cynthia Yoonjeong},
-  title        = {KArtDial-TTS: Knowledge-driven Articulatory Dialectal Text-to-Speech},
+  title        = {KAtDial-TTS: Knowledge-driven Attribute Dialectal Text-to-Speech},
   year         = {2025},
   howpublished = {\url{https://github.com/linguistylee/KArtDial-TTS}},
   note         = {ORCID: https://orcid.org/0000-0003-1323-049X}
