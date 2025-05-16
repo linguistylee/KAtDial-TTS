@@ -1,10 +1,10 @@
 import re
 
 """
-us_to_uk_phonology_KArtDial.py
+us_to_uk_phonology_KAtDial.py
 --------------------------------------
 Rule-based American English (SAE) to British English (SBE) IPA converter
-for KArtDial-TTS (Knowledge-driven Articulatory Dialectal Text-to-Speech),
+for KAtDial-TTS (Knowledge-driven Attribute Dialectal Text-to-Speech),
 developed by USC SAIL.
 
 Author: Cynthia Yoonjeong Lee
@@ -15,7 +15,7 @@ Date: 2025-04-29
 Description:
 This script applies a series of regex-based phonological transformation rules
 to convert Standard American English (SAE) IPA transcriptions into Standard British English (SBE) IPA,
-designed for use in KArtDial-TTS dialect-aware synthesis pipelines.
+designed for use in KAtDial-TTS dialect-aware synthesis pipelines.
 
 It includes mappings from Misaki (internal phoneme set) to eSpeak-compatible IPA:
     ps = ps.replace('ʤ', 'dʒ').replace('ʧ', 'tʃ')
