@@ -72,7 +72,7 @@ Click to listen to the US and UK versions produced from aligned phoneme transcri
 
 ## 🧠 Code
 
-- `us_to_uk_phonology_KArtDial.py` — Core rule engine that applies regex-based transformations to Misaki phoneme strings
+- `us_to_uk_phonology_KAtDial.py` — Core rule engine that applies regex-based transformations to Misaki phoneme strings
 
 ---
 
