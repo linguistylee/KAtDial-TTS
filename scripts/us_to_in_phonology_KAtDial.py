@@ -139,7 +139,7 @@ TRANSFORMATION_RULES = [
     # Anticipates Step 2 & 3 rhoticity changes (ɚ -> ə, ɜɹ -> ɜə)
 
     # 1. zebra: (z ˈ i b ɹ ə -> 6) vs (z ˈ e b ɹ ə -> 6)
-    ("lexical_zebra",      r"zˈibɹə",     "zˈebɹə"),
+    ("lexical_zebra",      r"zˈibTa",     "zˈebTa"),
 
     # 2. herb: (ˈ ɜ ə b -> 4) -> (h ˈ e b -> 4) 
     # Logic: ɜə (2) becomes e (1) to make room for h (1).
@@ -170,7 +170,7 @@ TRANSFORMATION_RULES = [
 
     # 9. privacy: (p ɹ ˈ I v ə s i -> 8) -> (p ɹ ˈ ɪ v ə s i -> 8)
     # Misaki 'I' (aɪ) is 1 char; 'ɪ' is 1 char.
-    ("lexical_privacy",    r"pɹˈIvəsi",   "pɹˈɪvəsi"),
+    ("lexical_privacy",    r"pTˈIvəsi",   "pTˈɪvəsi"),
 
     # 10. lieutenant: (l u t ˈ ɛ n ə n t -> 10) -> (l ɛ f ˈ ɛ n ə n t -> 10)
     # 3-for-3 swap (lut -> lɛf).
@@ -178,9 +178,9 @@ TRANSFORMATION_RULES = [
 
     # 11. address: (ə ˈ d ɹ ɛ s -> 6) -> (ˈ æ d ɹ ɛ s -> 6)
     # Stress shift before trap_general.
-    ("lexical_address",    r"əˈdɹɛs",     "ˈædɹɛs"),
+    ("lexical_address",    r"əˈdɹɛs",     "ˈɑdɹɛs"),
 
     # 12. ballet: (b æ ˈ l A -> 5) -> (ˈ b æ l A -> 5)
     # Preserves Misaki 'A' (/eɪ/) formatting.
-    ("lexical_ballet",     r"bæˈlA",      "ˈbælA"),
+    ("lexical_ballet",     r"bɑˈle",      "ˈbɑle"),
 ]
