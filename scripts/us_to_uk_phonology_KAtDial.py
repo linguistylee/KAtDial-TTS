@@ -197,7 +197,7 @@ TRANSFORMATION_RULES = [
 
     # 12. ballet: (b æ ˈ l A -> 5) -> (ˈ b æ l A -> 5)
     # Preserves Misaki 'A' (/eɪ/) formatting.
-    ("lexical_ballet",     r"bæˈlA",      "ˈbælA"),
+    ("lexical_ballet",     r"bɑˈlA",      "ˈbɑlA"),
     
     # MARY–MARRY–MERRY Split
     ("mary_mary",    r"mˈɛɹi",    "mˈeɹi"),       # Mary
