@@ -149,13 +149,56 @@ TRANSFORMATION_RULES = [
     ("undo_glottalization", r"ʔ(?=(?:ᵊn|n̩|n)\b)", "t"), 
     
     # -------------------------
-    # Lexical Exceptions
+    # Lexical Exceptions (Strict 1:1 Alignment)
     # -------------------------
-    ("lexical_tissue",    r"tˈɪʃu",      "tˈɪsu"),       # tissue
-    ("lexical_schedule",  r"skˈɛʤul",  "sjˈɛʤul"),   # schedule
-    ("lexical_leisure",   r"lˈiʒɚ",    "lˈɛʒə"),     # leisure
-    ("lexical_sure",      r"ʃˈʊɹ",      "ʃˈʊə"),      # sure
+    # Anticipates Step 2 & 3 rhoticity changes (ɚ -> ə, ɜɹ -> ɜə)
 
+    # 1. zebra: (z ˈ i b ɹ ə -> 6) vs (z ˈ e b ɹ ə -> 6)
+    ("lexical_zebra",      r"zˈibɹə",     "zˈebɹə"),
+
+    # 2. herb: (ˈ ɜ ə b -> 4) -> (h ˈ e b -> 4) 
+    # Logic: ɜə (2) becomes e (1) to make room for h (1).
+    ("lexical_herb",       r"ˈɜəb",       "hˈeb"),
+
+    # 3. clerk: (k l ˈ ɜ ə k -> 6) -> (k l ˈ ɑ ɑ k -> 6)
+    # Matches post r-drop ɜə and replaces with lengthened ɑɑ.
+    ("lexical_clerk",      r"klˈɜək",     "klˈɑɑk"),
+
+    # 4. buoy: (b ˈ u i -> 4) -> (b ˈ ɔ ɪ -> 4)
+    # Uses expanded IPA ɔɪ to fill the exact slot of US 'ui'.
+    ("lexical_buoy",       r"bˈui",       "bˈɔɪ"),
+
+    # 5. bologna: (b ə l ˈ Q n i -> 7) -> (b ə l ˈ Q n j -> 7) 
+    # Swaps final vowel 'i' for palatal 'j' to preserve count.
+    ("lexical_bologna",    r"bəlˈQni",    "bəlˈQnj"),
+
+    # 6. schedule: (s k ˈ ɛ ʤ u l -> 7) -> (ʃ j ˈ ɛ ʤ u l -> 7)
+    # Preserves your sk -> ʃj workaround.
+    ("lexical_schedule",   r"skˈɛʤul",    "ʃjˈɛʤul"),
+
+    # 7. tissue: (t ˈ ɪ ʃ u -> 5) -> (t ˈ ɪ s u -> 5)
+    ("lexical_tissue",     r"tˈɪʃu",      "tˈɪsu"),
+
+    # 8. leisure: (l ˈ i ʒ ə -> 5) -> (l ˈ ɛ ʒ ə -> 5)
+    # Matches after ɚ -> ə conversion.
+    ("lexical_leisure",    r"lˈiʒə",      "lˈɛʒə"),
+
+    # 9. privacy: (p ɹ ˈ I v ə s i -> 8) -> (p ɹ ˈ ɪ v ə s i -> 8)
+    # Misaki 'I' (aɪ) is 1 char; 'ɪ' is 1 char.
+    ("lexical_privacy",    r"pɹˈIvəsi",   "pɹˈɪvəsi"),
+
+    # 10. lieutenant: (l u t ˈ ɛ n ə n t -> 10) -> (l ɛ f ˈ ɛ n ə n t -> 10)
+    # 3-for-3 swap (lut -> lɛf).
+    ("lexical_lt",         r"lutˈɛnənt",  "lɛfˈɛnənt"),
+
+    # 11. address: (ə ˈ d ɹ ɛ s -> 6) -> (ˈ æ d ɹ ɛ s -> 6)
+    # Stress shift before trap_general.
+    ("lexical_address",    r"əˈdɹɛs",     "ˈædɹɛs"),
+
+    # 12. ballet: (b æ ˈ l A -> 5) -> (ˈ b æ l A -> 5)
+    # Preserves Misaki 'A' (/eɪ/) formatting.
+    ("lexical_ballet",     r"bæˈlA",      "ˈbælA"),
+    
     # MARY–MARRY–MERRY Split
     ("mary_mary",    r"mˈɛɹi",    "mˈeɹi"),       # Mary
     ("mary_fairy",   r"fˈɛɹi",    "fˈeɹi"),       # fairy
