@@ -59,9 +59,9 @@ TRANSFORMATION_RULES = [
     # Spanish L1 speakers don’t aspirate word-initial /p t k/, using voiced stops instead.
     # Misaki doesn’t have separate “unaspirated” voiceless symbols,
     # so remapping /p/→/b/, /t/→/d/, /k/→/ɡ/ at word start is a practical hack.
-    ("stop_p_to_b_word_initial", r"\bp", "b"),  # /p/ → /b/
-    ("stop_t_to_d_word_initial", r"\bt", "d"),  # /t/ → /d/
-    ("stop_k_to_g_word_initial", r"\bk", "ɡ"),  # /k/ → /ɡ/
+    # ("stop_p_to_b_word_initial", r"\bp", "b"),  # /p/ → /b/
+    # ("stop_t_to_d_word_initial", r"\bt", "d"),  # /t/ → /d/
+    # ("stop_k_to_g_word_initial", r"\bk", "ɡ"),  # /k/ → /ɡ/
 
     # -------------------------
     # Consonant Substitutions only at word-initial or primary-stressed syllable onsets
