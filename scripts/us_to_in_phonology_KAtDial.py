@@ -97,7 +97,7 @@ TRANSFORMATION_RULES = [
     # Consonant Substitutions
     # ------------------------------------
     ("v_to_w", r"v", "w"),
-    ("f_to_ph", r"f", "p"),            # Embedding handles p-aspiration
+    # ("f_to_ph", r"f", "p"),            # Embedding handles p-aspiration
     ("ʒ_to_z", r"ʒ", "z"),
     # ("ŋ_final_to_ŋɡ", r"ŋ\b", "ŋɡ"), # Embedding handles nasal/stop nuance
 
